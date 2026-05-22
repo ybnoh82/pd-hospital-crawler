@@ -5,3 +5,9 @@ description = "플랜닥스 타깃병원 크롤링 에이전트"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "ruff>=0.15.14",
+]
