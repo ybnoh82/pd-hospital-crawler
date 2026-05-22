@@ -1,0 +1,399 @@
+{
+  "_comment": "최선 결과 가정 샘플. 더힐피부과의원 잠실 기준. 실제 크롤링은 일부 필드가 unverified/null 일 수 있음.",
+
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-2054184311",
+      "naver_place_url": "https://m.place.naver.com/hospital/2054184311",
+      "naver_place_id": "2054184311"
+    },
+    "identity_verification": {
+      "status": "match",
+      "notes": null
+    },
+    "name": {
+      "official": "더힐피부과의원 잠실",
+      "input": "더힐피부과의원 잠실"
+    },
+    "address": {
+      "sido": "서울",
+      "sigungu": "송파구",
+      "eupmyeondong": "신천동",
+      "road": "서울 송파구 올림픽로 329 잠실르엘상가 4층 432~438호",
+      "detail": "4층 432~438호",
+      "latitude": 37.515941,
+      "longitude": 127.1069067
+    },
+    "contact": {
+      "phone": "02-417-1102",
+      "email": "yjh34600@naver.com",
+      "fax": null
+    },
+    "business": {
+      "specialty": "피부과",
+      "business_no": "487-41-01418",
+      "opened_at": "2023-08"
+    },
+    "operations": {
+      "business_hours": "월·금 10:00~20:00 / 화·수·목 10:00~19:30 / 토 09:30~16:00 / 점심 13:00~14:00(토 제외) / 일·공휴일 휴진",
+      "parking": "주차 가능 (잠실 르엘아파트 상가 내 지하 주차장)",
+      "accessibility": "휠체어 출입 가능",
+      "facilities": "예약, 무선 인터넷, 남녀 화장실 구분, 대기공간, 단체 이용 가능, 주차, 프라이빗 1인 관리실, 외국인 환자 응대 가능 (EN·ZH·JA·RU)"
+    },
+    "branches": {
+      "type": "branch",
+      "network_group": "더힐피부과의원",
+      "this_branch_name": "잠실점",
+      "sibling_branches": [
+        {"name": "신사본점", "url": "http://www.thehealskin.co.kr/", "naver_place_id": null, "address": "서울 강남구 신사동"},
+        {"name": "동대문점", "url": "http://thehealddm.com/", "naver_place_id": null, "address": "서울 동대문구"},
+        {"name": "마포공덕점", "url": "http://thehealmapo.com/", "naver_place_id": null, "address": "서울 마포구 공덕동"}
+      ]
+    },
+    "languages": {
+      "supported": ["ko", "en", "zh-CN", "ja", "ru"],
+      "detection_evidence": [
+        {"method": "html_lang", "value": "ko (default)"},
+        {"method": "hreflang", "value": "en, zh-CN, ja, ru"},
+        {"method": "path_pattern", "value": "/en/, /zh-cn/, /jp/, /ru/"},
+        {"method": "body_text", "value": "영어·중국어 간체·일본어·러시아어 본문 확인"},
+        {"method": "language_selector", "value": "우상단 EN / 中 / 日 / RU 토글 UI"}
+      ]
+    }
+  },
+
+  "doctors": [
+    {
+      "name": "양정화",
+      "role": "대표원장",
+      "representative": true,
+      "specialty": "피부과 전문의",
+      "is_specialist": 1,
+      "introduction": "서울대 의대 출신 피부과 전문의. 미용피부외과·피부레이저 학회 수상 경력. 더힐피부과 그룹 신사본점 대표원장 경력. 영어·중국어 진료 가능.",
+      "image_url": "https://thehealjamsil.com/images/doctor_yjh.jpg",
+      "years_at_clinic": 3,
+      "license_school": "서울대학교 의과대학 졸업 / 서울대학교병원 수련의 / 강북삼성병원 피부과 전문의",
+      "career": "전 더힐피부과의원 신사본점 대표원장, 전 갤러리아피부과의원 원장, 전 리뉴미피부과의원 원장",
+      "society": "대한피부과학회 정회원, 대한피부과의사회 정회원, 대한임상피부치료연구회 정회원, 대한피부항노화학회 회원",
+      "awards": "제13차 대한피부암학회 및 제23차 대한미용피부외과학회 공동심포지엄 최우수연제상(2018), 제20회 대한피부레이저학회 우수연제상(2018)",
+      "consultation_areas": ["리프팅", "스킨부스터", "색소", "안티에이징", "외국인 환자"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "소병우",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부과 전문의",
+      "is_specialist": 1,
+      "introduction": "아주대 의대 출신 피부과 전문의. 피부과 전공의·전임의 수련 후 임상 경력 다년.",
+      "image_url": "https://thehealjamsil.com/images/doctor_sbw.jpg",
+      "years_at_clinic": 2,
+      "license_school": "아주대학교 의과대학 졸업 / 아주대학교병원 피부과 전공의·전임의",
+      "career": "전 오체안피부과 수원점 원장, 전 참조은병원 피부과 과장",
+      "society": "대한피부과학회 정회원, 대한피부과의사회 정회원, 대한임상피부치료연구회 정회원",
+      "awards": null,
+      "consultation_areas": ["리프팅", "여드름", "흉터"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "조용세",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부과 전문의",
+      "is_specialist": 1,
+      "introduction": "강남성심병원 피부과 출신. 여드름·아토피·여드름주사 학회 활동.",
+      "image_url": "https://thehealjamsil.com/images/doctor_jys.jpg",
+      "years_at_clinic": 1,
+      "license_school": "강남성심병원 피부과 레지던트",
+      "career": "전 국군고양병원 피부과장, 전 미소가인피부과 삼성점 원장, 전 더셀피부과 강남점 원장",
+      "society": "대한피부과학회 정회원, 대한피부과의사회 정회원, 대한임상피부연구회 정회원, 대한아토피피부염학회 정회원, 대한여드름주사학회 정회원",
+      "awards": null,
+      "consultation_areas": ["여드름", "아토피", "색소"],
+      "verification_status": "verified"
+    }
+  ],
+
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/2054184311",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 4.7,
+        "review_visitor_count": 30,
+        "review_blog_count": 28,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "2054184311",
+        "registered_at": null
+      },
+      "raw_notes": null
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "https://thehealjamsil.com/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null, "review_visitor_count": null, "review_blog_count": null,
+        "follower_count": null, "post_count": null, "last_post_at": null,
+        "event_count": 12, "ad_active": null, "id_in_platform": null, "registered_at": null
+      },
+      "raw_notes": "이벤트 페이지 12건 — 실제 가격 미공개 다수. 5개 언어 운영 (ko/en/zh-CN/ja/ru) — 우상단 토글로 페이지 전환"
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/theheal_jamsil/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null, "review_visitor_count": null, "review_blog_count": null,
+        "follower_count": 4200, "post_count": 380, "last_post_at": "2026-05-15",
+        "event_count": null, "ad_active": null, "id_in_platform": "theheal_jamsil", "registered_at": null
+      },
+      "raw_notes": null
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": "https://blog.naver.com/thehealjs",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null, "review_visitor_count": null, "review_blog_count": null,
+        "follower_count": null, "post_count": 142, "last_post_at": "2026-05-18",
+        "event_count": null, "ad_active": null, "id_in_platform": "thehealjs", "registered_at": null
+      },
+      "raw_notes": null
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_QcxdlX",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null, "review_visitor_count": null, "review_blog_count": null,
+        "follower_count": 1850, "post_count": null, "last_post_at": null,
+        "event_count": null, "ad_active": null, "id_in_platform": "_QcxdlX", "registered_at": null
+      },
+      "raw_notes": null
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null, "review_visitor_count": null, "review_blog_count": null,
+        "follower_count": null, "post_count": null, "last_post_at": null,
+        "event_count": 0, "ad_active": 0, "id_in_platform": null, "registered_at": null
+      },
+      "raw_notes": "잠실점 미등록 확인. 동대문점(ID:6750)·마포공덕점(ID:7335)·신사본점(ID:7698) 은 등록"
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null, "review_visitor_count": null, "review_blog_count": null,
+        "follower_count": null, "post_count": null, "last_post_at": null,
+        "event_count": 0, "ad_active": 0, "id_in_platform": null, "registered_at": null
+      },
+      "raw_notes": "잠실점 미등록 확인"
+    }
+  ],
+
+  "products": [
+    {
+      "raw_name": "엘라비에 리투오",
+      "matched_name_kr": "엘라비에 리투오",
+      "matched_name_en": "ELRAVIE Re2O",
+      "category": "스킨부스터",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://thehealjamsil.com/?idx=c69892d4942fbf/c698932c642fec",
+         "evidence": "콜라겐·엘라스틴·히알루론산을 직접 채워주는 ECM 스킨부스터. FDA 승인·AATB 인증. hADM(무세포동종진피) 성분."},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/thehealjs/post-12",
+         "evidence": "엘라비에 리투오 시술 후기"},
+        {"channel": "instagram", "url": "https://www.instagram.com/theheal_jamsil/p/abc",
+         "evidence": "신규 도입! 엘라비에 리투오"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리쥬란",
+      "matched_name_kr": "리쥬란 힐러",
+      "matched_name_en": "Rejuran Healer",
+      "category": "스킨부스터",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://thehealjamsil.com/products", "evidence": "리쥬란 시술 안내"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/thehealjs/post-08", "evidence": "리쥬란 1cc 회당"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "equipment": [
+    {
+      "raw_name": "써마지 FLX",
+      "matched_name_kr": "써마지 FLX",
+      "matched_name_en": "Thermage FLX",
+      "category": "리프팅·타이트닝",
+      "mention_count": 5,
+      "sources": [
+        {"channel": "homepage", "url": "https://thehealjamsil.com/equipment", "evidence": "뛰어난 탄력과 자연스러운 리프팅"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/thehealjs/post-15", "evidence": "써마지 600샷 패키지"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "울쎄라피 프라임",
+      "matched_name_kr": "울쎄라피 프라임",
+      "matched_name_en": "Ultherapy Prime",
+      "category": "리프팅·타이트닝",
+      "mention_count": 4,
+      "sources": [
+        {"channel": "homepage", "url": "https://thehealjamsil.com/equipment", "evidence": "전 세계 1백만의 프리미엄 안티에이징"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "포텐자",
+      "matched_name_kr": "포텐자",
+      "matched_name_en": "POTENZA",
+      "category": "모공·흉터",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://thehealjamsil.com/equipment", "evidence": "멀티 성능의 고주파 레이저"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "treatments": [
+    {
+      "treatment_name": "써마지 FLX 600샷",
+      "category": "리프팅",
+      "linked_equipment": "써마지 FLX",
+      "linked_product": null,
+      "price": {
+        "text": "180만원",
+        "low": 1800000,
+        "high": 1800000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 1,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://thehealjamsil.com/event"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "리쥬란 힐러 1cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "리쥬란 힐러",
+      "price": {
+        "text": "5~12만원 (회당)",
+        "low": 50000,
+        "high": 120000,
+        "unit": "cc",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 1,
+        "duration_months": 3,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/6750"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "포텐자 5월 이벤트",
+      "category": "리프팅·재생",
+      "linked_equipment": "포텐자",
+      "linked_product": null,
+      "price": {
+        "text": "33만원 (이벤트가, 정가 50만원)",
+        "low": 330000,
+        "high": 330000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 1,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/6750/events/abc"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "보톡스 사각턱",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {"sessions": null, "duration_months": null, "event_period": null},
+      "source": {"channel": "homepage", "url": "https://thehealjamsil.com/menu"},
+      "verification_status": "verified"
+    }
+  ],
+
+  "crawl_meta": {
+    "status": "success",
+    "error_message": null,
+    "crawl_date": "2026-05-20",
+    "sources_used": [
+      "https://m.place.naver.com/hospital/2054184311",
+      "https://thehealjamsil.com/",
+      "https://thehealjamsil.com/event",
+      "https://thehealjamsil.com/en/",
+      "https://thehealjamsil.com/zh-cn/",
+      "https://thehealjamsil.com/jp/",
+      "https://blog.naver.com/thehealjs",
+      "https://www.gangnamunni.com/hospitals/6750"
+    ],
+    "agent_version": "skill-2026-05-20",
+    "notes": [
+      "잠실점 강남언니/바비톡 미등록 — 형제 지점은 등록 확인",
+      "홈페이지 5개 언어 운영 (ko/en/zh-CN/ja/ru) — K-뷰티 인바운드 영업 가치 높음"
+    ],
+    "tool_calls_approx": 22
+  },
+
+  "run_meta": {
+    "model": "claude-sonnet-4-6",
+    "turns": 24,
+    "total_cost_usd": 0.6543,
+    "input_tokens": 145000,
+    "output_tokens": 8500,
+    "cache_read_tokens": 60000,
+    "cache_write_tokens": 12000,
+    "elapsed_seconds": 245,
+    "stream_error": null
+  }
+}
