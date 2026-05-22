@@ -1,0 +1,1037 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-1286143820",
+      "naver_place_id": "1286143820",
+      "naver_place_url": "https://m.place.naver.com/hospital/1286143820"
+    },
+    "name": {
+      "official": "닥터이레이저피부과의원",
+      "display": "닥터이레이저피부과의원",
+      "brand": "닥터이레이저",
+      "aliases": ["Dr. eLaser"]
+    },
+    "identity_verification": {
+      "status": "match",
+      "input_name": "닥터이레이저피부과의원",
+      "found_name": "닥터이레이저피부과의원",
+      "notes": "네이버 플레이스·홈페이지 모두 동일 명칭 확인"
+    },
+    "address": {
+      "road": "서울특별시 강남구 선릉로 830",
+      "detail": "공신진흥빌딩 2층",
+      "jibun": "청담동 84-7",
+      "sido": "서울",
+      "sigungu": "강남구",
+      "emdong": "청담동",
+      "zipcode": "06071",
+      "latitude": 37.5260162,
+      "longitude": 127.0404584
+    },
+    "contact": {
+      "phone": "02-543-2202",
+      "phone_naver": "0507-1491-2202",
+      "email": null,
+      "fax": null
+    },
+    "business": {
+      "representative": "서광석",
+      "business_no": "180-17-01638",
+      "specialty": "피부과",
+      "opened_at": null,
+      "employee_count": null
+    },
+    "operations": {
+      "business_hours": {
+        "mon": "10:30-20:00 (접수 19:30)",
+        "tue": "10:30-20:00 (접수 19:30)",
+        "wed": "10:30-20:00 (접수 19:30)",
+        "thu": "10:30-20:00 (접수 19:30)",
+        "fri": "10:30-20:00 (접수 19:30)",
+        "sat": "10:30-17:00 (접수 16:30)",
+        "sun": "휴진",
+        "lunch_break": null,
+        "holiday": "일요일·공휴일 휴진"
+      },
+      "reservation_required": true,
+      "parking": true,
+      "facilities": ["예약", "무선 인터넷", "남/녀 화장실 구분", "대기공간", "주차", "발렛파킹"]
+    },
+    "branches": {
+      "type": "single",
+      "group_name": null,
+      "sibling_branches": []
+    },
+    "languages": {
+      "supported": ["ko", "en"],
+      "detection_evidence": [
+        {
+          "type": "subdomain",
+          "evidence": "https://en.drelaser.com — 영문 홈페이지 별도 운영 확인"
+        }
+      ]
+    }
+  },
+  "doctors": [
+    {
+      "name": "서광석",
+      "role": "대표원장",
+      "representative": true,
+      "is_specialist": 1,
+      "specialty": "피부과",
+      "degree": "의학박사",
+      "introduction": "피부과 전문의·의학박사. 닥터이레이저피부과의원 대표원장.",
+      "career": [
+        "연세대학교 의과대학 졸업",
+        "연세대학교 대학원 의학박사",
+        "한양대학교병원 피부과 전공의",
+        "분당서울대학교병원 피부과 전임의"
+      ],
+      "society": [
+        "대한피부과학회",
+        "대한레이저피부모발학회"
+      ],
+      "awards": [],
+      "license_school": ["연세대학교 의과대학"],
+      "consultation_areas": ["색소·기미", "리프팅", "여드름·흉터", "안티에이징", "레이저시술"],
+      "verification_status": "verified",
+      "sources": ["homepage", "naver_place"]
+    },
+    {
+      "name": "김진아",
+      "role": "원장",
+      "representative": false,
+      "is_specialist": 1,
+      "specialty": "가정의학과",
+      "degree": null,
+      "introduction": "가정의학과 전문의.",
+      "career": [],
+      "society": [],
+      "awards": [],
+      "license_school": [],
+      "consultation_areas": ["안티에이징", "스킨케어"],
+      "verification_status": "verified",
+      "sources": ["homepage"]
+    },
+    {
+      "name": "최정은",
+      "role": "원장",
+      "representative": false,
+      "is_specialist": 0,
+      "specialty": null,
+      "degree": null,
+      "introduction": "닥터이레이저 의료진.",
+      "career": [],
+      "society": [],
+      "awards": [],
+      "license_school": [],
+      "consultation_areas": [],
+      "verification_status": "verified",
+      "sources": ["homepage"]
+    },
+    {
+      "name": "김준혁",
+      "role": "원장",
+      "representative": false,
+      "is_specialist": 0,
+      "specialty": null,
+      "degree": null,
+      "introduction": "닥터이레이저 의료진.",
+      "career": [],
+      "society": [],
+      "awards": [],
+      "license_school": [],
+      "consultation_areas": [],
+      "verification_status": "verified",
+      "sources": ["homepage"]
+    },
+    {
+      "name": "안승민",
+      "role": "원장",
+      "representative": false,
+      "is_specialist": 1,
+      "specialty": "가정의학과",
+      "degree": null,
+      "introduction": "가정의학과 전문의.",
+      "career": [],
+      "society": [],
+      "awards": [],
+      "license_school": [],
+      "consultation_areas": [],
+      "verification_status": "inferred",
+      "sources": ["gangnamunni"]
+    }
+  ],
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/1286143820",
+      "verification_status": "verified",
+      "metadata": {
+        "id_in_platform": "1286143820",
+        "rating": 4.95,
+        "review_visitor_count": 1006,
+        "review_blog_count": 2150,
+        "follower_count": null,
+        "post_count": null,
+        "event_count": null,
+        "ad_active": null,
+        "last_post_at": null
+      },
+      "raw_notes": "평점 4.95, 방문자리뷰 1,006건, 블로그리뷰 2,150건"
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "https://www.drelaser.com",
+      "verification_status": "verified",
+      "metadata": {
+        "id_in_platform": null,
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "event_count": 5,
+        "ad_active": null,
+        "last_post_at": null
+      },
+      "raw_notes": "한국어/영어(en.drelaser.com) 이중 언어 운영. 이벤트 페이지 5건 이상 확인."
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/drelaser",
+      "verification_status": "unverified",
+      "metadata": {
+        "id_in_platform": "drelaser",
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "event_count": null,
+        "ad_active": null,
+        "last_post_at": null
+      },
+      "raw_notes": "계정 존재 확인(홈페이지 링크). 로그인 벽으로 팔로워·게시물 수 미확인."
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": "https://blog.naver.com/drlaser12",
+      "verification_status": "verified",
+      "metadata": {
+        "id_in_platform": "drlaser12",
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": 278,
+        "event_count": null,
+        "ad_active": null,
+        "last_post_at": "2026-04-29"
+      },
+      "raw_notes": "블로그 게시물 278건, 최근 게시일 2026-04-29 확인."
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_vVUjs",
+      "verification_status": "verified",
+      "metadata": {
+        "id_in_platform": "_vVUjs",
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "event_count": null,
+        "ad_active": null,
+        "last_post_at": null
+      },
+      "raw_notes": "카카오 채널 존재 확인. 팔로워 수 미공개."
+    },
+    {
+      "channel_type": "youtube",
+      "category": "sns",
+      "url": "https://www.youtube.com/@닥터이레이저서광석",
+      "verification_status": "verified",
+      "metadata": {
+        "id_in_platform": "닥터이레이저서광석",
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 441,
+        "post_count": 312,
+        "event_count": null,
+        "ad_active": null,
+        "last_post_at": null
+      },
+      "raw_notes": "구독자 441명, 동영상 312개 확인."
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": "https://www.gangnamunni.com/hospitals/3278",
+      "verification_status": "verified",
+      "metadata": {
+        "id_in_platform": "3278",
+        "rating": 9.6,
+        "review_visitor_count": 4654,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "event_count": 11,
+        "ad_active": 1,
+        "last_post_at": null
+      },
+      "raw_notes": "평점 9.6, 후기 4,654건, 이벤트 11건. 광고 노출 확인."
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": "https://web.babitalk.com/hospitals/3587",
+      "verification_status": "verified",
+      "metadata": {
+        "id_in_platform": "3587",
+        "rating": 3.8,
+        "review_visitor_count": 14,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "event_count": 9,
+        "ad_active": 1,
+        "last_post_at": null
+      },
+      "raw_notes": "평점 3.8, 후기 14건, 이벤트 9건. 강남언니 대비 활용도 낮음."
+    },
+    {
+      "channel_type": "yeoshin",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "id_in_platform": null,
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "last_post_at": null
+      },
+      "raw_notes": "site:yeoshin.co.kr/hospitals 검색 결과 미등록 확인. 신규 영업 기회."
+    },
+    {
+      "channel_type": "sungyesa",
+      "category": "advertising",
+      "url": "https://sungyesa.com/hlist/66650",
+      "verification_status": "verified",
+      "metadata": {
+        "id_in_platform": "66650",
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "event_count": null,
+        "ad_active": null,
+        "last_post_at": null
+      },
+      "raw_notes": "성예사 등록 확인. 상세 리뷰/이벤트 수 미추출."
+    }
+  ],
+  "products": [
+    {
+      "raw_name": "리투오",
+      "matched_name_kr": "엘라비에 리투오",
+      "matched_name_en": "Elravie Retouch",
+      "category": "스킨부스터",
+      "mention_count": 3,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "엘라비에 리투오 스킨부스터 시술 소개"
+        },
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/3278",
+          "evidence": "리투오 이벤트 카드 노출"
+        },
+        {
+          "channel": "blog_naver",
+          "url": "https://blog.naver.com/drlaser12",
+          "evidence": "블로그 포스팅 내 리투오 언급"
+        }
+      ]
+    },
+    {
+      "raw_name": "쥬베룩",
+      "matched_name_kr": "쥬베룩",
+      "matched_name_en": "Juvelook",
+      "category": "스킨부스터",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "쥬베룩 피부재생 시술 소개"
+        },
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/3278",
+          "evidence": "쥬베룩 이벤트 카드"
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "raw_name": "울쎄라피 프라임",
+      "matched_name_kr": "울쎄라피 프라임",
+      "matched_name_en": "Ultherapy Prime",
+      "category": "리프팅",
+      "mention_count": 5,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "울쎄라피 프라임 HIFU 리프팅 장비 페이지"
+        },
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/3278",
+          "evidence": "울쎄라피 프라임 이벤트 카드"
+        }
+      ]
+    },
+    {
+      "raw_name": "써마지 FLX",
+      "matched_name_kr": "써마지 FLX",
+      "matched_name_en": "Thermage FLX",
+      "category": "리프팅",
+      "mention_count": 6,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "써마지 FLX 고주파 리프팅 장비 소개"
+        },
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/3278",
+          "evidence": "써마지 FLX 600샷 이벤트 카드"
+        }
+      ]
+    },
+    {
+      "raw_name": "티타늄",
+      "matched_name_kr": "티타늄",
+      "matched_name_en": "Titanium",
+      "category": "리프팅",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "티타늄 RF 리프팅 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "세르프",
+      "matched_name_kr": "세르프",
+      "matched_name_en": "SERF",
+      "category": "리프팅",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "세르프 HIFU 리프팅 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "슈링크",
+      "matched_name_kr": "슈링크",
+      "matched_name_en": "Shrink",
+      "category": "리프팅",
+      "mention_count": 3,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "슈링크 HIFU 리프팅"
+        },
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/3278",
+          "evidence": "슈링크 이벤트 카드"
+        }
+      ]
+    },
+    {
+      "raw_name": "인모드",
+      "matched_name_kr": "인모드 포마/FX",
+      "matched_name_en": "InMode Forma / FX",
+      "category": "리프팅",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "인모드 RF 리프팅 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "온다",
+      "matched_name_kr": "온다",
+      "matched_name_en": "ONDA",
+      "category": "리프팅",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "온다 마이크로웨이브 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "카프리 레이저",
+      "matched_name_kr": "카프리",
+      "matched_name_en": "Capri Laser",
+      "category": "여드름",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "카프리 레이저 여드름 치료 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "레블라이트SI",
+      "matched_name_kr": "레블라이트 SI",
+      "matched_name_en": "Revlite SI",
+      "category": "색소",
+      "mention_count": 3,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "레블라이트SI 레이저 토닝 장비 소개"
+        },
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/3278",
+          "evidence": "듀얼토닝 이벤트(레블라이트 기반)"
+        }
+      ]
+    },
+    {
+      "raw_name": "포토나스타워커",
+      "matched_name_kr": "스타워커 MaQX",
+      "matched_name_en": "StarWalker MaQX",
+      "category": "색소",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "포토나 스타워커 색소 레이저 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "루비",
+      "matched_name_kr": "루비 레이저",
+      "matched_name_en": "Ruby Laser",
+      "category": "색소",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "루비 레이저 오타모반·기미 치료 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "CO2 레이저",
+      "matched_name_kr": "CO₂ 프락셔널 (ActiveFX/DeepFX)",
+      "matched_name_en": "CO2 Fractional Laser",
+      "category": "재생 / 흉터",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "CO2 레이저 흉터·재생 시술 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "포텐자",
+      "matched_name_kr": "포텐자",
+      "matched_name_en": "POTENZA",
+      "category": "리프팅 / 재생",
+      "mention_count": 2,
+      "verification_status": "verified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "포텐자 마이크로니들RF 소개"
+        },
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/3278",
+          "evidence": "포텐자 이벤트 카드"
+        }
+      ]
+    },
+    {
+      "raw_name": "골드PPT",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 2,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "여드름 8단계 골드PPT 시술 소개"
+        },
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/3278",
+          "evidence": "골드PTT 이벤트 카드 (표기 혼용)"
+        }
+      ]
+    },
+    {
+      "raw_name": "PDT ALA",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "PDT ALA 광역동치료 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "프리미엄 블랙필",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "프리미엄 블랙필 피부관리 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "듀얼에일린",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "듀얼에일린 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "악센토",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "악센토 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "헐리우드스펙트라",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "헐리우드스펙트라 토닝 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "클라리티2",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "클라리티2 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "피코프락셀",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "피코프락셀 재생 레이저 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "에어서브시전",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "에어서브시전 흉터 치료 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "스펙트라 프락셀",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "스펙트라 프락셀 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "디아지 EX",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "디아지 EX 장비 소개"
+        }
+      ]
+    },
+    {
+      "raw_name": "어펌 멀티플렉스",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://www.drelaser.com",
+          "evidence": "어펌 멀티플렉스 장비 소개"
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "treatment_name": "잡티색소 듀얼토닝레이저 진정 포함 패키지",
+      "category": "색소",
+      "linked_equipment": "레블라이트 SI",
+      "linked_product": null,
+      "price": {
+        "text": "165,000원",
+        "low": 165000,
+        "high": 165000,
+        "currency": "KRW",
+        "unit": "회"
+      },
+      "package": {
+        "is_package": true,
+        "session_count": 1,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "닥터 여드름듀얼레이저&진정",
+      "category": "여드름",
+      "linked_equipment": "카프리",
+      "linked_product": null,
+      "price": {
+        "text": "165,000원",
+        "low": 165000,
+        "high": 165000,
+        "currency": "KRW",
+        "unit": "회"
+      },
+      "package": {
+        "is_package": false,
+        "session_count": 1,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "비스포크 토닝 레이저 10회",
+      "category": "색소",
+      "linked_equipment": "레블라이트 SI",
+      "linked_product": null,
+      "price": {
+        "text": "759,000원",
+        "low": 759000,
+        "high": 759000,
+        "currency": "KRW",
+        "unit": "패키지"
+      },
+      "package": {
+        "is_package": true,
+        "session_count": 10,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "여드름엔 8단계 골드PTT",
+      "category": "여드름",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "275,000원",
+        "low": 275000,
+        "high": 275000,
+        "currency": "KRW",
+        "unit": "회"
+      },
+      "package": {
+        "is_package": false,
+        "session_count": 1,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "써마지 FLX 600샷",
+      "category": "리프팅",
+      "linked_equipment": "써마지 FLX",
+      "linked_product": null,
+      "price": {
+        "text": "600,000원",
+        "low": 600000,
+        "high": 600000,
+        "currency": "KRW",
+        "unit": "회"
+      },
+      "package": {
+        "is_package": false,
+        "session_count": 1,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "울쎄라피 프라임 200라인",
+      "category": "리프팅",
+      "linked_equipment": "울쎄라피 프라임",
+      "linked_product": null,
+      "price": {
+        "text": "800,000원",
+        "low": 800000,
+        "high": 800000,
+        "currency": "KRW",
+        "unit": "회"
+      },
+      "package": {
+        "is_package": false,
+        "session_count": 1,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "슈링크 300샷",
+      "category": "리프팅",
+      "linked_equipment": "슈링크",
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "currency": "KRW",
+        "unit": "회"
+      },
+      "package": {
+        "is_package": false,
+        "session_count": 1,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "포텐자 시술",
+      "category": "리프팅 / 재생",
+      "linked_equipment": "포텐자",
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "currency": "KRW",
+        "unit": "회"
+      },
+      "package": {
+        "is_package": false,
+        "session_count": 1,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "Early Summer Event — 리프팅 패키지",
+      "category": "리프팅",
+      "linked_equipment": "써마지 FLX",
+      "linked_product": null,
+      "price": {
+        "text": "600,000원~3,200,000원",
+        "low": 600000,
+        "high": 3200000,
+        "currency": "KRW",
+        "unit": "패키지"
+      },
+      "package": {
+        "is_package": true,
+        "session_count": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com"
+      },
+      "verification_status": "verified"
+    }
+  ],
+  "crawl_meta": {
+    "status": "success",
+    "sources_used": [
+      "https://m.place.naver.com/hospital/1286143820",
+      "https://www.drelaser.com",
+      "https://en.drelaser.com",
+      "https://www.instagram.com/drelaser",
+      "https://blog.naver.com/drlaser12",
+      "https://pf.kakao.com/_vVUjs",
+      "https://www.youtube.com/@닥터이레이저서광석",
+      "https://www.gangnamunni.com/hospitals/3278",
+      "https://web.babitalk.com/hospitals/3587",
+      "https://sungyesa.com/hlist/66650"
+    ],
+    "crawl_date": "2026-05-22",
+    "tool_calls_approx": 40,
+    "notes": "여신티켓 미등록 — 신규 광고채널 영업 기회. 강남언니 9.6점·후기 4,654건으로 광고채널 신뢰도 매우 높음. 바비톡 활용도 낮음(후기 14건). 영문 홈페이지 운영으로 K-뷰티 인바운드 잠재 가치. 블로그 278건·유튜브 312개 — 콘텐츠 자산 풍부. 기준 데이터에 없는 장비 12종 (골드PPT, PDT ALA, 프리미엄 블랙필 등) alias 추가 후처리 필요.",
+    "error_message": null
+  },
+  "run_meta": {
+    "model": "claude-sonnet-4-6",
+    "run_id": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_cost_usd": null,
+    "duration_sec": null
+  }
+}

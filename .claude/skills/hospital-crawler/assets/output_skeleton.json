@@ -1,0 +1,77 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "",
+      "naver_place_url": null,
+      "naver_place_id": null
+    },
+    "identity_verification": {
+      "status": null,
+      "notes": null
+    },
+    "name": {
+      "official": "",
+      "input": null
+    },
+    "address": {
+      "sido": "",
+      "sigungu": "",
+      "eupmyeondong": null,
+      "road": null,
+      "detail": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": null,
+      "email": null,
+      "fax": null
+    },
+    "business": {
+      "specialty": null,
+      "business_no": null,
+      "opened_at": null
+    },
+    "operations": {
+      "business_hours": null,
+      "parking": null,
+      "accessibility": null,
+      "facilities": null
+    },
+    "branches": {
+      "type": null,
+      "network_group": null,
+      "this_branch_name": null,
+      "sibling_branches": null
+    },
+    "languages": {
+      "supported": [],
+      "detection_evidence": []
+    }
+  },
+  "doctors": [],
+  "channels": [],
+  "products": [],
+  "equipment": [],
+  "treatments": [],
+  "crawl_meta": {
+    "status": "partial",
+    "error_message": null,
+    "sources_used": [],
+    "crawl_date": null,
+    "agent_version": null,
+    "notes": [],
+    "tool_calls_approx": null
+  },
+  "run_meta": {
+    "model": null,
+    "turns": null,
+    "total_cost_usd": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "elapsed_seconds": null,
+    "stream_error": null
+  }
+}

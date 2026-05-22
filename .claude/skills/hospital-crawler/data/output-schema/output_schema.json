@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "HospitalResearchOutput",
-  "description": "에이전트 1회 실행 산출 JSON. 매칭(표준명)은 에이전트가 reference/products.json·equipment.json·aliases.json 을 직접 보고 채운다. 후처리 정규화·fuzzy 매칭 없음.",
+  "description": "에이전트 1회 실행 산출 JSON. 매칭(표준명)은 에이전트가 data/products.json·equipment.json·aliases.json 을 직접 보고 채운다. 후처리 정규화·fuzzy 매칭 없음.",
   "type": "object",
   "required": ["hospital", "doctors", "channels", "products", "equipment", "treatments", "crawl_meta", "run_meta"],
   "properties": {
@@ -176,17 +176,17 @@
           "channel_type": {
             "type": "string",
             "enum": [
-              "naver_place", "homepage", "instagram", "blog_naver", "kakao_channel",
-              "youtube", "facebook", "tiktok",
-              "gangnamunni", "babitalk", "yeoshin", "goodoc", "modoodoc", "doctornow", "ddocdoc",
+              "naver_place", "homepage",
+              "instagram", "blog_naver", "kakao_channel", "youtube",
+              "gangnamunni", "babitalk", "yeoshin", "sungyesa",
               "other"
             ],
-            "description": "엄격한 enum. 변형 표기 사용 금지 (naver_blog→blog_naver, kakao→kakao_channel 등)."
+            "description": "엄격한 enum. 변형 표기 사용 금지 (naver_blog→blog_naver, kakao→kakao_channel 등). SNS 4종(인스타·네이버블로그·카카오채널·유튜브), 광고채널 4종(강남언니·바비톡·여신티켓·성예사) 한정. 페이스북·X·스레드·틱톡은 미용 영업 신호가 약해 본 스킬 추적 범위 밖."
           },
           "category": {
             "type": "string",
             "enum": ["own", "sns", "advertising"],
-            "description": "own: 네이버플레이스·홈페이지. sns: 인스타·블로그·유튜브·카카오. advertising: 강남언니·바비톡·여신·굿닥·모두닥·닥터나우·똑닥."
+            "description": "own: 네이버플레이스·홈페이지 (2종). sns: 인스타·네이버블로그·카카오채널·유튜브 (4종). advertising: 강남언니·바비톡·여신티켓·성예사 (4종)."
           },
           "url": {"type": ["string", "null"]},
           "verification_status": {"type": "string", "enum": ["verified", "unverified", "inferred"]},
@@ -213,13 +213,13 @@
 
     "products": {
       "type": "array",
-      "description": "에이전트가 reference/products.json 의 product_kr·aliases.json 의 canonical_name 을 보고 matched_name_kr 을 채운다.",
+      "description": "에이전트가 data/products.json 의 product_kr·aliases.json 의 canonical_name 을 보고 matched_name_kr 을 채운다.",
       "items": {
         "type": "object",
         "required": ["raw_name"],
         "properties": {
           "raw_name": {"type": "string", "description": "병원 표기 원문 그대로"},
-          "matched_name_kr": {"type": ["string", "null"], "description": "reference 의 product_kr 정확 복사. 모르면 null. 추측 금지."},
+          "matched_name_kr": {"type": ["string", "null"], "description": "data/ 의 product_kr 정확 복사. 모르면 null. 추측 금지."},
           "matched_name_en": {"type": ["string", "null"]},
           "category": {"type": ["string", "null"]},
           "mention_count": {"type": ["integer", "null"], "description": "본문에서 언급된 횟수 (영업 신호)"},
@@ -243,7 +243,7 @@
 
     "equipment": {
       "type": "array",
-      "description": "에이전트가 reference/equipment.json 의 name_kr·aliases.json 의 canonical_name 을 보고 matched_name_kr 을 채운다.",
+      "description": "에이전트가 data/equipment.json 의 name_kr·aliases.json 의 canonical_name 을 보고 matched_name_kr 을 채운다.",
       "items": {
         "type": "object",
         "required": ["raw_name"],

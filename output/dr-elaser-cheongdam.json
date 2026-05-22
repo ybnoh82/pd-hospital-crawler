@@ -1,0 +1,1158 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-1286143820",
+      "naver_place_url": "https://m.place.naver.com/hospital/1286143820",
+      "naver_place_id": "1286143820"
+    },
+    "identity_verification": {
+      "status": "match",
+      "notes": "네이버 플레이스·홈페이지·강남언니·성예사 모두 동일 병원·동일 주소 확인"
+    },
+    "name": {
+      "official": "닥터이레이저피부과의원",
+      "input": "닥터이레이저피부과의원"
+    },
+    "address": {
+      "sido": "서울",
+      "sigungu": "강남구",
+      "eupmyeondong": "청담동",
+      "road": "서울특별시 강남구 선릉로 830 (청담동 84-7, 공신진흥빌딩) 2층",
+      "detail": "공신진흥빌딩 2층",
+      "latitude": 37.5260162,
+      "longitude": 127.0404584
+    },
+    "contact": {
+      "phone": "02-543-2202",
+      "email": null,
+      "fax": null
+    },
+    "business": {
+      "specialty": "피부과",
+      "business_no": "180-17-01638",
+      "opened_at": "2021-05-20"
+    },
+    "operations": {
+      "business_hours": "월~금 10:30~20:00 (접수마감 19:30) / 토 10:30~17:00 (접수마감 16:30) / 일 정기휴무 / 점심시간 없이 진료",
+      "parking": "건물 내 주차 가능 (최초 60분 5,000원, 추가 10분당 1,000원, 최대 100,000원). 발렛 무료 (지하주차장)",
+      "accessibility": "화장실 휠체어 이용 가능",
+      "facilities": [
+        "예약",
+        "무선 인터넷",
+        "남/녀 화장실 구분",
+        "대기공간",
+        "화장실 휠체어 이용가능",
+        "주차",
+        "발렛파킹",
+        "제로페이"
+      ]
+    },
+    "branches": {
+      "type": "single",
+      "network_group": null,
+      "this_branch_name": null,
+      "sibling_branches": null
+    },
+    "languages": {
+      "supported": ["ko", "en"],
+      "detection_evidence": [
+        {"method": "language_selector", "value": "헤더 우상단 English 토글"},
+        {"method": "path_pattern", "value": "en.drelaser.com 별도 서브도메인 운영"},
+        {"method": "body_text", "value": "WhatsApp · WeChat 상담 채널 안내 (외국인 응대 가능 시그널)"}
+      ]
+    }
+  },
+
+  "doctors": [
+    {
+      "name": "서광석",
+      "role": "대표원장",
+      "representative": true,
+      "specialty": "피부과 전문의 / 의학박사",
+      "is_specialist": 1,
+      "introduction": "20년 경력 피부과 전문의. 정확한 진단과 섬세한 시술로 레이저 치료의 기준을 만들어가는 청담동 닥터이레이저 피부과 대표원장.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": [
+        "경희대 의과대학 피부과 외래교수",
+        "성균관대 의과대학 피부과 외래교수",
+        "전) 씨앤씨 피부과 대표원장",
+        "전) 나무 성형외과피부과 원장",
+        "전) 클라앤비 피부과 대표원장"
+      ],
+      "society": [
+        "대한 피부과 의사회 정회원",
+        "대한 피부과 개원의협의회 정회원",
+        "대한 모발이식 학회 정회원",
+        "대한 피부미용외과 학회 정회원"
+      ],
+      "awards": null,
+      "consultation_areas": ["기미", "색소", "리프팅", "여드름", "흉터", "모공", "필러", "보톡스"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "김진아",
+      "role": "원장",
+      "representative": false,
+      "specialty": "가정의학과",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": null,
+      "society": null,
+      "awards": null,
+      "consultation_areas": ["필러", "리프팅", "제모", "피부", "보톡스"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "김준혁",
+      "role": "원장",
+      "representative": false,
+      "specialty": null,
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": null,
+      "society": null,
+      "awards": null,
+      "consultation_areas": ["필러", "리프팅", "제모", "피부", "보톡스"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "안승민",
+      "role": "원장",
+      "representative": false,
+      "specialty": "가정의학과",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": null,
+      "society": null,
+      "awards": null,
+      "consultation_areas": ["필러", "리프팅", "제모", "피부", "보톡스"],
+      "verification_status": "verified"
+    }
+  ],
+
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/1286143820",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 4.95,
+        "review_visitor_count": 1006,
+        "review_blog_count": 2150,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "1286143820",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "별점 4.95(상위권). 방문자 리뷰 1,006 · 블로그 리뷰 2,150. 대표키워드: 청담동피부과·리프팅·여드름·흉터·기미·잡티"
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "https://www.drelaser.com/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 3,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "이벤트 페이지에 진행중 이벤트 3건 (Early Summer Skin Renewal 2026-04-30~06-30, 구독권 2026-03-01~12-31, 설레는봄 이벤트 종료). 영문 서브도메인 en.drelaser.com 운영, WhatsApp·WeChat 안내 — K-뷰티 인바운드 신호."
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/drelaser/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 536,
+        "post_count": 444,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "drelaser",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "팔로워 536명, 게시물 444개. 로그인 벽 때문에 최근 게시일은 미확인."
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": "https://blog.naver.com/drlaser12",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": 278,
+        "last_post_at": "2026-05-20",
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "drlaser12",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "전체 글 278개. 최근 포스트 2026-05-20 (남자 피부과 시술), 5/14 (리투오), 5/6 (이중턱 리프팅) 등 주 1회 이상 활성 발행."
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_vVUjs",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 3756,
+        "post_count": null,
+        "last_post_at": "2026-05-14",
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "_vVUjs",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "친구 3,756명. 카톡 채널에 블로그 1,196건 노출. 채팅 상담 가능."
+    },
+    {
+      "channel_type": "facebook",
+      "category": "sns",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "페이스북 페이지 운영 흔적 없음 — site:facebook.com 검색 + 홈페이지 푸터 모두 미노출."
+    },
+    {
+      "channel_type": "x",
+      "category": "sns",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "X(트위터) 계정 운영 흔적 없음."
+    },
+    {
+      "channel_type": "threads",
+      "category": "sns",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "스레드 계정 운영 흔적 없음. 인스타와 동일 handle(drelaser)로도 미확인."
+    },
+    {
+      "channel_type": "youtube",
+      "category": "sns",
+      "url": "https://www.youtube.com/@%EB%8B%A5%ED%84%B0%EC%9D%B4%EB%A0%88%EC%9D%B4%EC%A0%80%EC%84%9C%EA%B4%91%EC%84%9D",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 441,
+        "post_count": 312,
+        "last_post_at": "2026-05-18",
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "@닥터이레이저서광석",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "구독자 441명, 동영상 312개 (Shorts 다수). 최근 영상 4일 전 업로드(2026-05-18 추정). 외부 제작사 COHITCO 협업. 매우 활성 — 대표원장 본인이 전면."
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": "https://www.gangnamunni.com/hospitals/3278",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 9.6,
+        "review_visitor_count": 4654,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 11,
+        "ad_active": null,
+        "id_in_platform": "3278",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "고객평가우수병원. 평점 9.6 (10점 만점). 후기 4,654건. 이벤트 11건. 의사 페이지 별도 (서광석 doctors/982 — 후기 540건, 평점 9.8). 상담신청 818명 누적."
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "바비톡 미등록 확인. site:babitalk.com 검색 결과 0건."
+    },
+    {
+      "channel_type": "yeoshin",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "여신티켓 미등록 확인. site:yeoshin.co.kr / yeoshin.com 검색 결과 직접 노출 없음."
+    },
+    {
+      "channel_type": "sungyesa",
+      "category": "advertising",
+      "url": "https://sungyesa.com/hlist/66650",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 4.0,
+        "review_visitor_count": 35,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": "2026-05-13",
+        "event_count": null,
+        "ad_active": 0,
+        "id_in_platform": "66650",
+        "registered_at": "2021-05-20",
+        "is_active": 1
+      },
+      "raw_notes": "성예사 등록 6년차. 종합평점 4.0/5 (35건 평가). 조회수 10,448. 가격 정보 공유 게시 다수 (여드름패키지 49만, LDM 80만, 쥬베룩+포텐자 펌핑팁 73만, 토닝레이저 16만 등). 광고형 노출은 없음 (커뮤니티 기반 리뷰 플랫폼)."
+    }
+  ],
+
+  "products": [
+    {
+      "raw_name": "리쥬란",
+      "matched_name_kr": "리쥬란 힐러",
+      "matched_name_en": "Rejuran Healer",
+      "category": "스킨부스터",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "쥬베룩이나 리쥬란 힐러 같은 스킨부스터를 피부 진피층에 직접 주입해 주면 속건조가 해결되면서 과도한 피지 분비가 잡힙니다."},
+        {"channel": "sungyesa", "url": "https://sungyesa.com/hlist/66650", "evidence": "골드ppt 리쥬란 (수술명) 후기"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "쥬베룩",
+      "matched_name_kr": "쥬베룩",
+      "matched_name_en": "Juvelook",
+      "category": "스킨부스터",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "3주 집중 모공·탄력 설계 솔루션: 포텐자600샷+쥬베룩부스터+물광4cc"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "쥬베룩이나 리쥬란 힐러 같은 스킨부스터를 피부 진피층에 직접 주입"},
+        {"channel": "sungyesa", "url": "https://sungyesa.com/hlist/66650", "evidence": "쥬베룩+포텐자 펌핑팁 시술 비용 공유 (730,000원)"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리투오",
+      "matched_name_kr": "엘라비에 리투오",
+      "matched_name_en": "ELRAVIE Re2O",
+      "category": "스킨부스터",
+      "mention_count": 4,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "스킨 코어 리빌딩: 리투오 x LDM 수분 밀도 케어 (리투오1시린지 3회 / 콜라겐토닝+LDM 3회)"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "리투오 스킨부스터 왜 시술 부위마다 다를까? (2026-05-14 포스트 제목)"},
+        {"channel": "youtube", "url": "https://www.youtube.com/@%EB%8B%A5%ED%84%B0%EC%9D%B4%EB%A0%88%EC%9D%B4%EC%A0%80%EC%84%9C%EA%B4%91%EC%84%9D", "evidence": "요즘 가장 핫한 콜라겐 주사 리투오, 여기에 맞으면 200% 돈 날립니다 (2주 전 영상)"},
+        {"channel": "kakao_channel", "url": "https://pf.kakao.com/_vVUjs", "evidence": "리투오 스킨부스터 큰맘 먹고 맞았는데 왜 효과가 없을까요? (블로그 발췌 노출)"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "보톡스",
+      "matched_name_kr": "보톡스",
+      "matched_name_en": "Botox",
+      "category": "톡신",
+      "mention_count": 4,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/face-contour-petit/botox", "evidence": "페이스컨투어/쁘띠 - 보톡스 시술 메뉴"},
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "얼굴소멸 & 윤곽 리프팅 옵션2: 풀페이스슈링크500샷+온다30kj + 침샘 or 턱보톡스 (150만원)"},
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=4", "evidence": "구독권 500만원: 주름보톡스 3부위 1회 / 700만원: 보톡스 무제한 1년"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "사각턱 보톡스: 하관 라인 정돈과 부드러운 인상"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "PS윤곽주사",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/face-contour-petit/ps-contour-injection", "evidence": "페이스컨투어/쁘띠 메뉴의 PS윤곽주사 항목"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "필러",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "필러",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/face-contour-petit/filler", "evidence": "페이스컨투어/쁘띠 메뉴의 필러 항목 (특정 브랜드 명시 없음)"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "equipment": [
+    {
+      "raw_name": "울쎄라피프라임",
+      "matched_name_kr": "울쎄라피 프라임",
+      "matched_name_en": "Ultherapy Prime",
+      "category": "리프팅",
+      "mention_count": 4,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/lifting-tightening/ultherapy-prime", "evidence": "보유장비 - 울쎄라피프라임 상세 페이지"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "울세라피 프라임으로 깊은 근막층부터 살을 당겨 뼈에 밀착시켜 줍니다."},
+        {"channel": "youtube", "url": "https://www.youtube.com/@%EB%8B%A5%ED%84%B0%EC%9D%B4%EB%A0%88%EC%9D%B4%EC%A0%80%EC%84%9C%EA%B4%91%EC%84%9D", "evidence": "울쎄라, 써마지 받아도 안 어려 보인다면? (영상 제목)"},
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/1286143820", "evidence": "대표 키워드 '리프팅' 노출"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "써마지 FLX",
+      "matched_name_kr": "써마지 FLX",
+      "matched_name_en": "Thermage FLX",
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/lifting-tightening/thermage-flx", "evidence": "보유장비 - 써마지 FLX 상세 페이지"},
+        {"channel": "youtube", "url": "https://www.youtube.com/@%EB%8B%A5%ED%84%B0%EC%9D%B4%EB%A0%88%EC%9D%B4%EC%A0%80%EC%84%9C%EA%B4%91%EC%84%9D", "evidence": "울쎄라, 써마지 받아도 안 어려 보인다면?"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "티타늄",
+      "matched_name_kr": "티타늄",
+      "matched_name_en": "Titanium",
+      "category": "리프팅",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/lifting-tightening/titanium-lifting", "evidence": "보유장비 - 티타늄 상세 페이지"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "세르프",
+      "matched_name_kr": "세르프",
+      "matched_name_en": "SERF",
+      "category": "리프팅",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/lifting-tightening/xerf", "evidence": "보유장비 - 세르프(XERF) 상세 페이지"},
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "세르프3단계 (세르프600샷) 2회 패키지 320만원"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "닥터이레이저피부과 EARLY SUMMER EVENT : 온다 슈링크 리투오 세르프 여드름 케어"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "슈링크",
+      "matched_name_kr": "슈링크",
+      "matched_name_en": "Shrink",
+      "category": "리프팅",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/lifting-tightening/shurink", "evidence": "보유장비 - 슈링크 상세 페이지"},
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "얼굴소멸 & 윤곽 리프팅: 풀페이스슈링크500샷+온다30kj"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "EARLY SUMMER EVENT : 온다 슈링크 리투오 세르프"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "인모드",
+      "matched_name_kr": "인모드 포마/FX",
+      "matched_name_en": "InMode Forma / FX",
+      "category": "리프팅",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/lifting-tightening/inmode", "evidence": "보유장비 - 인모드 상세 페이지"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "온다",
+      "matched_name_kr": "온다",
+      "matched_name_en": "ONDA",
+      "category": "리프팅",
+      "mention_count": 4,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/sub/lifting-tightening/onda", "evidence": "보유장비 - 온다 상세 페이지"},
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "얼굴소멸 & 윤곽 리프팅: 풀페이스슈링크500샷+온다30kj"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "이중턱 리프팅 다이어트로 개선되지 않는다면? 온다 리프팅 (2026-05-06)"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "온다 리프팅으로 턱밑의 불필요한 지방을 녹여 볼륨을 줄이고"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "포텐자",
+      "matched_name_kr": "포텐자",
+      "matched_name_en": "POTENZA",
+      "category": "리프팅 / 재생",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "패인 흉터 ALL-KILL: 포텐자&피코프락셀 (포텐자600샷+소노케어 3회 + 피코프락셀+재생관리 2회) 120만원 / 3주 집중 모공·탄력 설계: 포텐자600샷+쥬베룩부스터+물광4cc"},
+        {"channel": "sungyesa", "url": "https://sungyesa.com/hlist/66650", "evidence": "쥬베룩+포텐자 펌핑팁 시술 비용 공유 730,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "LDM",
+      "matched_name_kr": "LDM 물방울 리프팅",
+      "matched_name_en": "LDM (Local Dynamic Micro-massage)",
+      "category": "리프팅 / 스킨케어",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "스킨 코어 리빌딩: 리투오 x LDM 수분 밀도 케어 / 3주 집중 모공·탄력: LDM타이트닝"},
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "콜라겐토닝+LDM 3회"},
+        {"channel": "sungyesa", "url": "https://sungyesa.com/hlist/66650", "evidence": "LDM 시술 비용 공유 800,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "피코프락셀",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9", "evidence": "패인 흉터 ALL-KILL: 포텐자&피코프락셀 (피코프락셀+재생관리 2회)"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "클라리티 2",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "sources": [
+        {"channel": "blog_naver", "url": "https://blog.naver.com/drlaser12", "evidence": "클라리티 2 같은 레이저로 모낭을 선택적으로 파괴해 주면 수염의 굵기와 양이 줄어들어"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "treatments": [
+    {
+      "treatment_name": "롱-타임 올인원: 촘촘 스팟 & 시그니처 토닝 (시그니처토닝+스팟레이저+크림팩+모델링)",
+      "category": "색소 / 토닝",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "1,900,000원 (10회 패키지)",
+        "low": 1900000,
+        "high": 1900000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 10,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "스킨 코어 리빌딩 옵션1: 리투오 x LDM 수분 밀도 케어 (리투오1시린지 3회 / 콜라겐토닝+LDM 3회)",
+      "category": "스킨부스터",
+      "linked_equipment": "LDM 물방울 리프팅",
+      "linked_product": "엘라비에 리투오",
+      "price": {
+        "text": "2,500,000원 (패키지)",
+        "low": 2500000,
+        "high": 2500000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 6,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "스킨 코어 리빌딩 옵션2: 리투오 x LDM 수분 밀도 케어 (리투오1시린지 2회 / 콜라겐토닝+LDM 10회)",
+      "category": "스킨부스터",
+      "linked_equipment": "LDM 물방울 리프팅",
+      "linked_product": "엘라비에 리투오",
+      "price": {
+        "text": "3,000,000원 (패키지)",
+        "low": 3000000,
+        "high": 3000000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 12,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "여드름 끝장 패키지 옵션1 (닥터PDT ALA M 4회 + 카프리레이저3단계 + 여드름재생관리 + 모델링 6회)",
+      "category": "여드름",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "1,850,000원 (패키지)",
+        "low": 1850000,
+        "high": 1850000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "여드름 끝장 패키지 옵션2 (프리미엄PTT8단계 5회 + 여드름재생관리 5회)",
+      "category": "여드름",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "1,700,000원 (5회 패키지)",
+        "low": 1700000,
+        "high": 1700000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 5,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "패인 흉터 ALL-KILL: 포텐자&피코프락셀 (포텐자600샷+소노케어 3회 + 피코프락셀+재생관리 2회)",
+      "category": "흉터 / 재생",
+      "linked_equipment": "포텐자",
+      "linked_product": null,
+      "price": {
+        "text": "1,200,000원 (패키지)",
+        "low": 1200000,
+        "high": 1200000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "3주 집중 모공·탄력 설계 솔루션 (포텐자600샷+쥬베룩부스터+물광4cc / 세르프300샷 / LDM타이트닝)",
+      "category": "모공 / 탄력",
+      "linked_equipment": "포텐자",
+      "linked_product": "쥬베룩",
+      "price": {
+        "text": "1,550,000원 (3주 패키지)",
+        "low": 1550000,
+        "high": 1550000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "얼굴소멸 & 윤곽 리프팅 옵션1 (풀페이스슈링크500샷+온다30kj)",
+      "category": "리프팅",
+      "linked_equipment": "슈링크",
+      "linked_product": null,
+      "price": {
+        "text": "600,000원 (1회)",
+        "low": 600000,
+        "high": 600000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 1,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "얼굴소멸 & 윤곽 리프팅 옵션2 (풀페이스슈링크500샷+온다30kj + 침샘 or 턱보톡스)",
+      "category": "리프팅",
+      "linked_equipment": "슈링크",
+      "linked_product": "보톡스",
+      "price": {
+        "text": "1,500,000원 (3회 패키지)",
+        "low": 1500000,
+        "high": 1500000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 3,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "세르프3단계 (세르프600샷)",
+      "category": "리프팅",
+      "linked_equipment": "세르프",
+      "linked_product": null,
+      "price": {
+        "text": "3,200,000원 (2회 패키지)",
+        "low": 3200000,
+        "high": 3200000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 2,
+        "duration_months": null,
+        "event_period": "2026-04-30 ~ 2026-06-30"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "300만원 구독권 (5% 적립+내원시 5만원 상당 에스테틱or수액 5회 제공)",
+      "category": "구독권 / 패키지",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "3,000,000원",
+        "low": 3000000,
+        "high": 3000000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": 12,
+        "event_period": "2026-03-01 ~ 2026-12-31"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=4"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "500만원 구독권 (7% 적립+주름보톡스 3부위 1회+내원마다 수액or에스테틱)",
+      "category": "구독권 / 패키지",
+      "linked_equipment": null,
+      "linked_product": "보톡스",
+      "price": {
+        "text": "5,000,000원",
+        "low": 5000000,
+        "high": 5000000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": 12,
+        "event_period": "2026-03-01 ~ 2026-12-31"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=4"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "700만원 구독권 (10% 적립+보톡스 무제한 1년+내원마다 수액or에스테틱)",
+      "category": "구독권 / 패키지",
+      "linked_equipment": null,
+      "linked_product": "보톡스",
+      "price": {
+        "text": "7,000,000원",
+        "low": 7000000,
+        "high": 7000000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": 12,
+        "event_period": "2026-03-01 ~ 2026-12-31"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=4"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "잡티색소 듀얼토닝레이저 진정 포함 패키지",
+      "category": "색소 / 토닝",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "165,000원 (VAT 포함)",
+        "low": 165000,
+        "high": 165000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "여드름자국까지 치료하는 닥터 여드름듀얼레이저&진정",
+      "category": "여드름",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "165,000원 (VAT 포함)",
+        "low": 165000,
+        "high": 165000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "비스포크 토닝 레이저 10회 (잡티 홍조 붉음증 색소침착 여드름자국)",
+      "category": "색소 / 토닝",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "759,000원 (10회, VAT 포함)",
+        "low": 759000,
+        "high": 759000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 10,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "여드름엔 8단계 골드PTT",
+      "category": "여드름",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "275,000원 (VAT 포함)",
+        "low": 275000,
+        "high": 275000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/hospitals/3278"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "여드름패키지 (회원 신고 가격)",
+      "category": "여드름",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "490,000원",
+        "low": 490000,
+        "high": 490000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "sungyesa",
+        "url": "https://sungyesa.com/hlist/66650"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "LDM (회원 신고 가격)",
+      "category": "리프팅 / 스킨케어",
+      "linked_equipment": "LDM 물방울 리프팅",
+      "linked_product": null,
+      "price": {
+        "text": "800,000원",
+        "low": 800000,
+        "high": 800000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "sungyesa",
+        "url": "https://sungyesa.com/hlist/66650"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "쥬베룩+포텐자 펌핑팁 (회원 신고 가격)",
+      "category": "스킨부스터 / 리프팅",
+      "linked_equipment": "포텐자",
+      "linked_product": "쥬베룩",
+      "price": {
+        "text": "730,000원",
+        "low": 730000,
+        "high": 730000,
+        "unit": "패키지",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "sungyesa",
+        "url": "https://sungyesa.com/hlist/66650"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "토닝레이저 (체험형, 회원 신고 가격)",
+      "category": "색소 / 토닝",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "160,000원 (광고가)",
+        "low": 160000,
+        "high": 160000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "sungyesa",
+        "url": "https://sungyesa.com/hlist/66650"
+      },
+      "verification_status": "verified"
+    }
+  ],
+
+  "crawl_meta": {
+    "status": "success",
+    "error_message": null,
+    "sources_used": [
+      "https://m.place.naver.com/hospital/1286143820",
+      "https://m.place.naver.com/hospital/1286143820/information",
+      "https://www.drelaser.com/",
+      "https://www.drelaser.com/sub/dr-eLaser/identity",
+      "https://www.drelaser.com/sub/dr-eLaser/clinic-info",
+      "https://www.drelaser.com/sub/dr-eLaser/equipment",
+      "https://www.drelaser.com/event",
+      "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=9",
+      "https://www.drelaser.com/bbs/board.php?bo_table=event&wr_id=4",
+      "https://en.drelaser.com/",
+      "https://www.instagram.com/drelaser/",
+      "https://blog.naver.com/drlaser12",
+      "https://www.youtube.com/@%EB%8B%A5%ED%84%B0%EC%9D%B4%EB%A0%88%EC%9D%B4%EC%A0%80%EC%84%9C%EA%B4%91%EC%84%9D",
+      "https://pf.kakao.com/_vVUjs",
+      "https://www.gangnamunni.com/hospitals/3278",
+      "https://sungyesa.com/hlist/66650"
+    ],
+    "crawl_date": "2026-05-22",
+    "agent_version": "skill-2026-05-22",
+    "notes": [
+      "광고채널 4종 중 강남언니·성예사 등록(영업 완료), 바비톡·여신티켓 미등록 — 바비톡/여신티켓 신규 영업 기회 명확",
+      "강남언니 등록 강도 매우 높음: 평점 9.6, 후기 4,654건, 이벤트 11건, 상담신청 818명 누적, 고객평가우수병원 뱃지",
+      "SNS 7종 중 4종 활성(인스타·네이버블로그·카카오채널·유튜브), 3종 미운영(페이스북·X·스레드). 유튜브 312개 영상으로 콘텐츠 마케팅 매우 적극적(외부 제작사 COHITCO 협업)",
+      "네이버 플레이스 별점 4.95·블로그 리뷰 2,150건으로 자연 검색 노출·평판 매우 강함",
+      "홈페이지 한국어/영어 2개 언어 + WhatsApp + WeChat 안내 — 외국인 환자(중국·동남아·영미권) 인바운드 채널 명확",
+      "장비 7종 보유 (울쎄라피 프라임·써마지 FLX·티타늄·세르프·슈링크·인모드·온다) 중 6종이 리프팅·타이트닝 라인업 — 리프팅 특화 포지셔닝",
+      "구독권 패키지(300/500/700만원) 운영 — 객단가 높은 충성 고객 락인 모델 확인",
+      "강남언니에 의사 4명(서광석 대표원장+원장 3명) 등록되었으나 홈페이지에는 대표원장 1명만 노출 — 부원장 정보 비대칭. 홈페이지 정비 영업 포인트",
+      "성예사 가격 정보가 회원 신고 기반이라 신뢰성 낮음 — 공식 가격은 홈페이지 이벤트와 강남언니가 우선",
+      "시술 카테고리 자체 브랜딩 다수(시그니처토닝/닥터PDT/카프리레이저3단계/8단계 골드PTT 등) — 표준 매칭 불가 항목은 raw_name 보존"
+    ],
+    "tool_calls_approx": 28
+  },
+
+  "run_meta": {
+    "model": "claude-opus-4-7[1m]",
+    "turns": null,
+    "total_cost_usd": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "elapsed_seconds": null,
+    "stream_error": null
+  }
+}
