@@ -1,0 +1,921 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-563223381",
+      "naver_place_url": "https://m.place.naver.com/hospital/563223381",
+      "naver_place_id": "563223381"
+    },
+    "identity_verification": {
+      "status": "match",
+      "notes": "네이버 플레이스 공식명 '예쁨주의쁨의원 강남본점' — 입력명 '예쁨주의쁨의원'과 일치. 주소·전화 확인."
+    },
+    "name": {
+      "official": "예쁨주의쁨의원 강남본점",
+      "input": "예쁨주의쁨의원"
+    },
+    "address": {
+      "sido": "서울",
+      "sigungu": "강남구",
+      "eupmyeondong": "역삼동",
+      "road": "서울특별시 강남구 강남대로 470",
+      "detail": "808타워 12~15층, 13층(상담/접수)",
+      "latitude": 37.5043479,
+      "longitude": 127.0250552
+    },
+    "contact": {
+      "phone": "02-593-3344",
+      "email": null,
+      "fax": null
+    },
+    "business": {
+      "specialty": "피부과",
+      "business_no": null,
+      "opened_at": null
+    },
+    "operations": {
+      "business_hours": "평일 10:30~21:00(접수마감 19:30), 토 10:30~17:00(접수마감 15:30), 일·공휴일 11:00~17:00(접수마감 15:30)",
+      "parking": "무료(시술시간 내) — 제1주차장 강남CGV건물(자주식), 제2주차장 호텔 더 디자이너스 리즈 강남(기계식). 본원 도보 4분 거리",
+      "accessibility": "9호선·신분당선 신논현역 5번 출구 도보 1분",
+      "facilities": ["예약", "무료주차", "제로페이", "네이버페이"]
+    },
+    "branches": {
+      "type": "branch",
+      "network_group": "쁨클리닉 (PPEUMCLINIC)",
+      "this_branch_name": "강남본점",
+      "sibling_branches": [
+        {"name": "강남점", "url": "https://gangnam.ppeum.com", "naver_place_id": null, "address": null},
+        {"name": "신사예쁨주의쁨의원", "url": "https://www.gangnamunni.com/hospitals/2454", "naver_place_id": null, "address": null},
+        {"name": "서면점", "url": "https://www.gangnamunni.com/hospitals/2368", "naver_place_id": null, "address": null},
+        {"name": "명동점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "하남미사점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "범계점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "천호점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "대전점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "대구동성로점", "url": "https://www.gangnamunni.com/hospitals/3169", "naver_place_id": null, "address": null},
+        {"name": "대구중앙로점", "url": "https://www.gangnamunni.com/hospitals/3263", "naver_place_id": null, "address": null}
+      ]
+    },
+    "languages": {
+      "supported": ["ko"],
+      "detection_evidence": [
+        {"method": "body_text", "value": "홈페이지 전체 한국어 단일 운영"}
+      ]
+    }
+  },
+
+  "doctors": [
+    {
+      "name": "정헌진",
+      "role": "대표원장",
+      "representative": true,
+      "specialty": "피부과",
+      "is_specialist": 1,
+      "introduction": "서울대학교 의과대학 졸업 / 서울대학교병원 전문의. 큐오필 마스터 닥터스 인증",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": ["서울대학교 의과대학"],
+      "career": ["서울대학교병원 전문의"],
+      "society": null,
+      "awards": ["큐오필 마스터 닥터스"],
+      "consultation_areas": ["피부과", "리프팅", "스킨부스터", "필러", "보톡스"],
+      "verification_status": "verified"
+    }
+  ],
+
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/563223381",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": 4200,
+        "review_blog_count": 388,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "563223381",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "신논현역 5번 출구 9m. 전문의 11명(가정의학과 7, 소아청소년과 2, 외과 1, 피부과 1). 편의: 예약·주차"
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "https://sinnonhyeon.ppeum.com",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 40,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "강남본점 전용 서브도메인(sinnonhyeon.ppeum.com). 이벤트·시술예약·의료진·오시는길 페이지 운영. 실시간 시술예약 및 PVL(프리미엄VIP라운지) 별도 서비스 운영. Copyright ©2024 PPEUMCLINIC"
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/ppeum000/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "ppeum000",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "네이버 플레이스 공식 SNS 링크로 확인. curl 메타태그 추출 불가 — 팔로워·게시물 수 미수집"
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": "https://blog.naver.com/ppeum000",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "ppeum000",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "네이버 플레이스 공식 SNS 링크로 확인. 게시물 수·최근 게시일 미수집"
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_xjJpbC",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "_xjJpbC",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "WebSearch 결과 '강남예쁨주의쁨의원' 카카오채널 URL 확인"
+    },
+    {
+      "channel_type": "youtube",
+      "category": "sns",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "네이버 플레이스·홈페이지에서 유튜브 링크 미발견. 운영 여부 미확인"
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": "https://www.gangnamunni.com/hospitals/256",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": 5029,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": 1,
+        "id_in_platform": "256",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "site: 검색으로 /hospitals/256 확인. 5,029건 리뷰. 쁨클리닉 병행 표기. 의사 최선욱 강남언니 프로필 별도 존재(doctors/1272)"
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "바비톡 일반 검색 결과에서 강남본점 페이지 미발견. 미등록 추정"
+    },
+    {
+      "channel_type": "yeoshin",
+      "category": "advertising",
+      "url": "https://www.yeoshin.co.kr/hospitals/1307",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": 199,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": 1,
+        "id_in_platform": "1307",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "site: 검색으로 /hospitals/1307 확인. '신논현점' 표기로 등록. 199건 후기"
+    },
+    {
+      "channel_type": "sungyesa",
+      "category": "advertising",
+      "url": "https://sungyesa.com/hlist/18068",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 3.4,
+        "review_visitor_count": 352,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": 1,
+        "id_in_platform": "18068",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "site: 검색으로 /hlist/18068 확인. 종합 3.4/5 (352건). 의사친절 3.6 / 상담전문성 2.9 / 직원친절 3.3 / 시설 4.0 / 수술기대 3.1"
+    }
+  ],
+
+  "products": [
+    {
+      "raw_name": "쥬베룩 볼륨",
+      "matched_name_kr": "쥬베룩 볼륨",
+      "matched_name_en": "Juvelook Volume",
+      "category": "스킨부스터",
+      "mention_count": 5,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "쥬베룩 볼륨 1cc/4cc/8cc 이벤트 다수, 실시간 검색순위 7위"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "셀르디엠",
+      "matched_name_kr": "셀르디엠",
+      "matched_name_en": "Cellrediam",
+      "category": "스킨부스터",
+      "mention_count": 4,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "풀페이스 셀르디엠 7cc, 넥콜라겐 셀르디엠 이벤트. 실시간 검색 6위. ECM 5세대 상세설명 노출"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리쥬란힐러",
+      "matched_name_kr": "리쥬란 힐러",
+      "matched_name_en": "Rejuran Healer",
+      "category": "스킨부스터",
+      "mention_count": 4,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "리쥬란힐러 2cc 이벤트, 실시간 검색 5위, 듀얼 부스터 콤보"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "아이리쥬란힐러",
+      "matched_name_kr": "리쥬란 아이",
+      "matched_name_en": "Rejuran I",
+      "category": "스킨부스터",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "아이리쥬란힐러 1cc 이벤트. 제품 상세 설명 노출"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리쥬란 HB 플러스",
+      "matched_name_kr": "리쥬란 HB",
+      "matched_name_en": "Rejuran HB",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "[듀얼 광채 부스터] 리쥬란 HB 플러스 2cc + 릴리이드M 2cc"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "필로드 아이",
+      "matched_name_kr": "필로드 아이",
+      "matched_name_en": "Pillord Eye",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "필로드 아이 1cc + 1cc 이벤트 179,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "릴리이드M",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "스킨부스터",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "릴리이드M 2cc 이벤트, 리쥬란 HB+릴리이드M 콤보 패키지"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "수입 벨로테로",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "필러",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "수입 벨로테로 1cc 249,000원(이벤트) / 390,000원"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "equipment": [
+    {
+      "raw_name": "인모드 FX/FORMA",
+      "matched_name_kr": "인모드 포마/FX",
+      "matched_name_en": "InMode Forma / FX",
+      "category": "리프팅",
+      "mention_count": 6,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "인모드 FX모드 1부위/얼굴전체, FORMA모드 얼굴전체, 2가지모드 1+1 등 다수"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "슈링크 유니버스",
+      "matched_name_kr": "슈링크",
+      "matched_name_en": "Shrink",
+      "category": "리프팅",
+      "mention_count": 6,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "슈링크 유니버스 울트라 100샷/300샷, 아이리프팅, +PS주사 콤보 등 다수"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "온다 리프팅",
+      "matched_name_kr": "온다",
+      "matched_name_en": "ONDA",
+      "category": "리프팅",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "페이스 온다 리프팅 20KJ/40KJ/60KJ, 실시간 검색 3위"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "포텐자",
+      "matched_name_kr": "포텐자",
+      "matched_name_en": "POTENZA",
+      "category": "리프팅/재생",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "포텐자(팁 미포함) 이벤트, 골드PTT+포텐자+엑소좀+LDM 콤보"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "울쎄라피 프라임",
+      "matched_name_kr": "울쎄라피 프라임",
+      "matched_name_en": "Ultherapy Prime",
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "울쎄라피 프라임 100샷 299,000원, 300샷 1,200,000원 이벤트"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "써마지 FLX",
+      "matched_name_kr": "써마지 FLX",
+      "matched_name_en": "Thermage FLX",
+      "category": "리프팅",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "[울트라 써마지] 울트라인 300샷 + 써마지 FLX 300샷 콤보 1,990,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "티타늄 리프팅",
+      "matched_name_kr": "티타늄",
+      "matched_name_en": "Titanium",
+      "category": "리프팅",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "티타늄 리프팅 40KJ, 목주름 티타늄 리프팅 20KJ, 울트라인+티타늄 콤보"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "제네시스 레이저",
+      "matched_name_kr": "제네시스",
+      "matched_name_en": "Genesis Laser",
+      "category": "색소/여드름",
+      "mention_count": 4,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "제네시스+촉촉팩, 10회 패키지, 피코토닝+제네시스 콤보 등"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "프락셀",
+      "matched_name_kr": "프락셀",
+      "matched_name_en": "Fraxel",
+      "category": "재생/흉터",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "코 모공 프락셀, 나비존 프락셀 단독·3회 패키지"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "LDM",
+      "matched_name_kr": "LDM 물방울 리프팅",
+      "matched_name_en": "LDM (Local Dynamic Micro-massage)",
+      "category": "리프팅/스킨케어",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "골드PTT+포텐자+엑소좀+LDM(6분)+촉촉팩 패키지"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리프테라2",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "리프테라2 펜타입 3000샷, 목주름 리프테라2 2000샷+목주름스킨보톡스 이벤트"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "울트라인",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "리프팅",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "울트라인 100샷/300샷, 실시간 검색 8위. 울트라 티타늄·울트라 써마지 콤보"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "볼뉴머",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "볼뉴머 100샷 129,000원, 300샷 450,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "실펌 레이저",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "재생/리프팅",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "실펌 레이저(팁 미포함) 1회 99,000원, 3회 290,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리팟레이저",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "색소",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery", "evidence": "리팟레이저 5mm 단독, 피코토닝 콤보, 셀르디엠 콤보. 실시간 검색 4위"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "treatments": [
+    {
+      "treatment_name": "국산 주름보톡스 1부위",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "3,000원(이벤트) / 5,900원(정상)", "low": 3000, "high": 5900, "unit": "부위", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-12~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "윤곽주사 3cc",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "3,000원(이벤트) / 5,900원(정상)", "low": 3000, "high": 5900, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "국산 턱보톡스 50U",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "19,000원(이벤트) / 35,000원(정상)", "low": 19000, "high": 35000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-12~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "수입 독일산 주름보톡스 1부위",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "25,000원(이벤트) / 37,000원(정상)", "low": 25000, "high": 37000, "unit": "부위", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "수입 독일산 주름보톡스 4부위",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "99,000원(이벤트) / 196,000원(정상)", "low": 99000, "high": 196000, "unit": "패키지", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "수입 독일산 턱보톡스 50U",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "89,000원(이벤트) / 120,000원(정상)", "low": 89000, "high": 120000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": null},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "수입 독일산 얼굴전체 스킨보톡스",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "99,000원(이벤트) / 190,000원(정상)", "low": 99000, "high": 190000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-12~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "턱끝 필러 1cc",
+      "category": "필러",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "39,000원(이벤트) / 77,000원(정상)", "low": 39000, "high": 77000, "unit": "cc", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "국산필러 1cc",
+      "category": "필러",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "70,000원(이벤트) / 100,000원(정상)", "low": 70000, "high": 100000, "unit": "cc", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "수입 벨로테로 1cc",
+      "category": "필러",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "249,000원(이벤트) / 390,000원(정상)", "low": 249000, "high": 390000, "unit": "cc", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "슈링크 유니버스 울트라 100샷",
+      "category": "리프팅",
+      "linked_equipment": "슈링크",
+      "linked_product": null,
+      "price": {"text": "29,000원(이벤트) / 57,000원(정상)", "low": 29000, "high": 57000, "unit": "샷", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "슈링크 유니버스 울트라 300샷",
+      "category": "리프팅",
+      "linked_equipment": "슈링크",
+      "linked_product": null,
+      "price": {"text": "99,000원(이벤트) / 147,000원(정상)", "low": 99000, "high": 147000, "unit": "샷", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "페이스 온다 리프팅 20KJ",
+      "category": "리프팅",
+      "linked_equipment": "온다",
+      "linked_product": null,
+      "price": {"text": "99,000원(이벤트) / 195,000원(정상)", "low": 99000, "high": 195000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "페이스 온다 리프팅 40KJ",
+      "category": "리프팅",
+      "linked_equipment": "온다",
+      "linked_product": null,
+      "price": {"text": "290,000원(이벤트) / 480,000원(정상)", "low": 290000, "high": 480000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "인모드 FX모드 1부위",
+      "category": "리프팅",
+      "linked_equipment": "인모드 포마/FX",
+      "linked_product": null,
+      "price": {"text": "9,000원(이벤트) / 17,500원(정상)", "low": 9000, "high": 17500, "unit": "부위", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-22~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "얼굴 전체 인모드 FORMA모드",
+      "category": "리프팅",
+      "linked_equipment": "인모드 포마/FX",
+      "linked_product": null,
+      "price": {"text": "50,000원(이벤트) / 99,000원(정상)", "low": 50000, "high": 99000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "울쎄라피 프라임 100샷",
+      "category": "리프팅",
+      "linked_equipment": "울쎄라피 프라임",
+      "linked_product": null,
+      "price": {"text": "299,000원(이벤트) / 590,000원(정상)", "low": 299000, "high": 590000, "unit": "샷", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "울쎄라피 프라임 300샷",
+      "category": "리프팅",
+      "linked_equipment": "울쎄라피 프라임",
+      "linked_product": null,
+      "price": {"text": "1,200,000원(이벤트) / 1,770,000원(정상)", "low": 1200000, "high": 1770000, "unit": "샷", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "포텐자 (팁 미포함)",
+      "category": "리프팅/재생",
+      "linked_equipment": "포텐자",
+      "linked_product": null,
+      "price": {"text": "49,000원(이벤트) / 97,000원(정상)", "low": 49000, "high": 97000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "리프테라2 펜타입 3000샷",
+      "category": "리프팅",
+      "linked_equipment": "리프테라2",
+      "linked_product": null,
+      "price": {"text": "50,000원(이벤트) / 99,000원(정상)", "low": 50000, "high": 99000, "unit": "샷", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "울트라인 100샷",
+      "category": "리프팅",
+      "linked_equipment": "울트라인",
+      "linked_product": null,
+      "price": {"text": "249,000원(이벤트) / 350,000원(정상)", "low": 249000, "high": 350000, "unit": "샷", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "피코토닝",
+      "category": "색소/토닝",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "9,000원(이벤트) / 17,500원(정상)", "low": 9000, "high": 17500, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-19~2026-06-15"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "제네시스 레이저",
+      "category": "색소/여드름",
+      "linked_equipment": "제네시스",
+      "linked_product": null,
+      "price": {"text": "39,000원(이벤트, 촉촉팩 포함) / 74,000원(정상)", "low": 39000, "high": 74000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "실펌 레이저 (팁 미포함)",
+      "category": "재생/리프팅",
+      "linked_equipment": "실펌 레이저",
+      "linked_product": null,
+      "price": {"text": "99,000원(이벤트) / 190,000원(정상)", "low": 99000, "high": 190000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "리쥬란힐러 2cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "리쥬란 힐러",
+      "price": {"text": "149,000원(이벤트) / 270,000원(정상)", "low": 149000, "high": 270000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-12~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "아이리쥬란힐러 1cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "리쥬란 아이",
+      "price": {"text": "129,000원(이벤트) / 250,000원(정상)", "low": 129000, "high": 250000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": null},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "필로드 아이 1cc + 1cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "필로드 아이",
+      "price": {"text": "179,000원(이벤트) / 350,000원(정상)", "low": 179000, "high": 350000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "쥬베룩 볼륨 1cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "쥬베룩 볼륨",
+      "price": {"text": "49,000원(이벤트) / 89,000원(정상)", "low": 49000, "high": 89000, "unit": "cc", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "쥬베룩 볼륨 4cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "쥬베룩 볼륨",
+      "price": {"text": "269,000원(이벤트) / 500,000원(정상)", "low": 269000, "high": 500000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "쥬베룩 볼륨 8cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "쥬베룩 볼륨",
+      "price": {"text": "590,000원(이벤트) / 890,000원(정상)", "low": 590000, "high": 890000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "풀페이스 셀르디엠 1회 (7cc)",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "셀르디엠",
+      "price": {"text": "590,000원(이벤트) / 1,160,000원(정상)", "low": 590000, "high": 1160000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "릴리이드M 2cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "릴리이드M",
+      "price": {"text": "69,000원(이벤트) / 78,000원(정상)", "low": 69000, "high": 78000, "unit": "cc", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-04-28~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "팔뚝지방분해주사 50cc",
+      "category": "바디/체형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "69,000원(이벤트) / 120,000원(정상)", "low": 69000, "high": 120000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-12~2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://sinnonhyeon.ppeum.com/selectSurgery"},
+      "verification_status": "verified"
+    }
+  ],
+
+  "crawl_meta": {
+    "status": "partial",
+    "error_message": null,
+    "sources_used": [
+      "https://m.place.naver.com/hospital/563223381/home",
+      "https://m.place.naver.com/hospital/563223381/information",
+      "https://sinnonhyeon.ppeum.com",
+      "https://sinnonhyeon.ppeum.com/about?type=2",
+      "https://sinnonhyeon.ppeum.com/selectSurgery",
+      "https://www.instagram.com/ppeum000/",
+      "https://blog.naver.com/ppeum000",
+      "https://pf.kakao.com/_xjJpbC",
+      "https://www.gangnamunni.com/hospitals/256",
+      "https://www.yeoshin.co.kr/hospitals/1307",
+      "https://sungyesa.com/hlist/18068"
+    ],
+    "crawl_date": "2026-05-26",
+    "agent_version": "hospital-crawler-v1",
+    "notes": [
+      "전국 대형 체인 '쁨클리닉(PPEUMCLINIC)' 강남본점. 10개 이상 지점 운영. 강남언니 5,029건·성예사 352건으로 높은 온라인 노출도.",
+      "셀르디엠·쥬베룩볼륨·리쥬란 힐러가 실시간 인기 시술 TOP. ECM 스킨부스터(셀르디엠) 집중 마케팅 중.",
+      "수입 독일산 보톡스 = 멀츠사 제품(Xeomin/제오민 유력)으로 상세 설명 명시. matched_name_kr은 raw_name 불일치로 null 처리.",
+      "인스타그램 팔로워·블로그 게시물 수 미수집(curl 차단). Playwright로 추가 수집 권장.",
+      "바비톡 미등록 추정 — 강남본점 페이지 검색 결과 없음.",
+      "강남언니에서 의사 최선욱(doctors/1272) 프로필 별도 존재. 홈페이지 의료진 소개에는 정헌진 대표원장만 강남본점으로 표시.",
+      "리프테라2·울트라인·볼뉴머·실펌·리팟레이저는 장비 참조 데이터 미등록 — matched_name_kr null 처리. 향후 equipment.json 업데이트 필요."
+    ],
+    "tool_calls_approx": 28
+  },
+
+  "run_meta": {
+    "model": null,
+    "turns": null,
+    "total_cost_usd": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "elapsed_seconds": null,
+    "stream_error": null
+  }
+}

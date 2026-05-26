@@ -1,0 +1,773 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-37695352",
+      "naver_place_url": "https://m.place.naver.com/hospital/37695352",
+      "naver_place_id": "37695352"
+    },
+    "identity_verification": {
+      "status": "match",
+      "notes": "입력 hospital_name '유라인의원'과 네이버 플레이스·홈페이지·강남언니 모두 '유라인의원'으로 일치"
+    },
+    "name": {
+      "official": "유라인의원",
+      "input": "유라인의원"
+    },
+    "address": {
+      "sido": "서울",
+      "sigungu": "강남구",
+      "eupmyeondong": "청담동",
+      "road": "선릉로160길 7",
+      "detail": "유라인빌딩 B1, 2~5층 유라인의원",
+      "latitude": 37.5263639,
+      "longitude": 127.0409214
+    },
+    "contact": {
+      "phone": "02-516-7588",
+      "email": "ulineclinic00@gmail.com",
+      "fax": null
+    },
+    "business": {
+      "specialty": "성형외과, 외과, 피부과",
+      "business_no": "784-28-00174",
+      "opened_at": null
+    },
+    "operations": {
+      "business_hours": {
+        "monday": "10:00-20:00 (점심 13:00-14:00)",
+        "tuesday": "10:00-19:00 (점심 13:00-14:00)",
+        "wednesday": "10:00-19:00 (점심 13:00-14:00)",
+        "thursday": "10:00-20:00 (점심 13:00-14:00)",
+        "friday": "10:00-20:00 (점심 13:00-14:00)",
+        "saturday": "10:00-16:00 (점심 13:00-14:00)",
+        "sunday": "정기휴무"
+      },
+      "parking": "가능",
+      "accessibility": null,
+      "facilities": ["예약", "주차", "무선 인터넷", "남/녀 화장실 구분"]
+    },
+    "branches": {
+      "type": "single",
+      "network_group": null,
+      "this_branch_name": null,
+      "sibling_branches": null
+    },
+    "languages": {
+      "supported": ["ko"],
+      "detection_evidence": []
+    }
+  },
+  "doctors": [
+    {
+      "name": "유승민",
+      "role": "대표원장",
+      "representative": true,
+      "specialty": "Face Lifting, Body",
+      "is_specialist": null,
+      "introduction": "유라인클리닉 대표원장. 특허받은 비수술적 지방분해주사(컷주사) 개발",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": ["유라인클리닉 대표원장"],
+      "society": [
+        "대한 비만연구의사회 정회원",
+        "대한 비만건강학회 정회원",
+        "대한 미용성형레이저의학회 정회원",
+        "대한 레이저피부모발학회 정회원",
+        "대한 비만체형학회 정회원"
+      ],
+      "awards": null,
+      "consultation_areas": ["지방분해주사", "윤곽주사", "리프팅", "필러", "보톡스", "피부"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "문형민",
+      "role": "원장",
+      "representative": false,
+      "specialty": "Face Lifting",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": [
+        "유라인클리닉 원장",
+        "(前)뷰티라운지의원 부원장",
+        "(前)플랜에스의원 부원장",
+        "(前)플래티넘의원 부원장"
+      ],
+      "society": [
+        "한국 피부비만 성형학회 정회원",
+        "대한 미용성형레이저의학회 정회원"
+      ],
+      "awards": null,
+      "consultation_areas": ["리프팅"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "이효정",
+      "role": "원장",
+      "representative": false,
+      "specialty": "Body",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": null,
+      "society": [
+        "대한 비만연구의사회 정회원",
+        "대한 비만학회 정회원",
+        "대한 미용성형레이저의학회 정회원",
+        "대한 레이저피부모발학회 정회원",
+        "대한 비만미용체형학회 정회원",
+        "대한 비만미용치료학회 정회원"
+      ],
+      "awards": null,
+      "consultation_areas": ["바디 시술"],
+      "verification_status": "verified"
+    }
+  ],
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/37695352",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 4.16,
+        "review_visitor_count": 475,
+        "review_blog_count": 380,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "37695352",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "피부과·성형외과·외과 진료. 압구정로데오역 4번 출구 91m"
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "https://ulinebody.com",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 3,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "5월 이벤트 진행 중 (UP TO 49% OFF). 의료진/장비 별도 페이지 운영"
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/ulineclinic__official/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 9408,
+        "post_count": 1535,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "ulineclinic__official",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "bio: '당신의 라인을 책임지는 곳, 유라인클리닉입니다. Uline, Your Line, Our Care. 미국/한국 동시 특허 획득'. 팔로잉 4,081명. 별도 리뷰 계정(ulineclinic_review)도 운영"
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": "https://blog.naver.com/uline_clinic",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": 42,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "uline_clinic",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "카테고리: 유라인 소식, 공지사항, 진료안내, 리프팅, 페이스컷주사, 바디컷주사, 웨딩. 메인 페이지 글 미노출 상태"
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_YxchQM",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "_YxchQM",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": null
+    },
+    {
+      "channel_type": "youtube",
+      "category": "sns",
+      "url": "https://www.youtube.com/channel/UCPTrSYen42mN4azyIBYgrwA",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "UCPTrSYen42mN4azyIBYgrwA",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "WebFetch 로 구독자/영상 수 추출 실패. 채널 존재 확인"
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": "https://www.gangnamunni.com/hospitals/826",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 9.7,
+        "review_visitor_count": 10021,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 16,
+        "ad_active": 1,
+        "id_in_platform": "826",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "고객평가우수병원 뱃지. 유승민 원장 단독 등록 (9.8, 후기 8,451). 진료항목: 지방성형, 피부, 리프팅, 보톡스. 수요일 휴진으로 표기 (네이버 플레이스와 불일치)"
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "WebSearch 로 검색했으나 미등록 확인"
+    },
+    {
+      "channel_type": "yeoshin",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "WebSearch 로 검색했으나 미등록 확인"
+    },
+    {
+      "channel_type": "sungyesa",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "WebSearch 로 검색했으나 미등록 확인"
+    }
+  ],
+  "products": [
+    {
+      "raw_name": "보톡스",
+      "matched_name_kr": "보톡스",
+      "matched_name_en": "Botox",
+      "category": "톡신",
+      "mention_count": 3,
+      "sources": [
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/hospitals/826",
+          "evidence": "사각턱 보톡스, 종아리보톡스, 광대보톡스 이벤트 카드"
+        }
+      ],
+      "verification_status": "inferred"
+    }
+  ],
+  "equipment": [
+    {
+      "raw_name": "티타늄",
+      "matched_name_kr": "티타늄",
+      "matched_name_en": "Titanium",
+      "category": "리프팅",
+      "mention_count": 5,
+      "sources": [
+        {
+          "channel": "gangnamunni",
+          "url": "https://www.gangnamunni.com/events/50750",
+          "evidence": "티타늄리프팅 220,000원 이벤트"
+        },
+        {
+          "channel": "homepage",
+          "url": "https://ulinebody.com",
+          "evidence": "리프팅 메뉴에 티타늄 리프팅 포함"
+        },
+        {
+          "channel": "instagram",
+          "url": "https://www.instagram.com/ulineclinic__official/",
+          "evidence": "프로필 bio: 티타늄리프팅"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "3D 바디스캐너 PMT-3040",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "진단",
+      "mention_count": 1,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://ulinebody.com/equipment.php",
+          "evidence": "인체의 외형을 3차원으로 정밀 스캔하여 체형, 라인, 볼륨 변화를 수치화된 데이터로 분석"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "3D 메타뷰",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "진단",
+      "mention_count": 1,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://ulinebody.com/equipment.php",
+          "evidence": "3대의 카메라와 다중 광원을 활용해 피부 표면의 색소, 모공, 주름 및 얼굴의 입체적 굴곡·볼륨 3D 분석"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "인바디 970S",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "진단",
+      "mention_count": 1,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://ulinebody.com/equipment.php",
+          "evidence": "체중·체지방량·근육량·체수분 등 신체 구성 요소를 다각도로 분석하는 전문 체성분 분석 장비"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "뇌파맥검사기 BKM1_S",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "진단",
+      "mention_count": 1,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://ulinebody.com/equipment.php",
+          "evidence": "뇌파(EEG)와 맥파(PPG) 센서를 통해 현재의 컨디션을 수치화된 데이터로 확인"
+        }
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "treatments": [
+    {
+      "treatment_name": "지방분해주사 윤곽주사 컷주사",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "22,000원 (VAT 포함)",
+        "low": 22000,
+        "high": 22000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/18686"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "윤곽주사 얼굴지방분해주사 컷주사 사각턱 보톡스",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": "보톡스",
+      "price": {
+        "text": "22,000원 (VAT 포함)",
+        "low": 22000,
+        "high": 22000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/9646"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "티타늄리프팅",
+      "category": "리프팅",
+      "linked_equipment": "티타늄",
+      "linked_product": null,
+      "price": {
+        "text": "220,000원 (VAT 포함)",
+        "low": 220000,
+        "high": 220000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/50750"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "튠페이스리프팅 튠라이너 튠바디 지방분해주사 윤곽주사",
+      "category": "리프팅",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "138,000원 (VAT 포함)",
+        "low": 138000,
+        "high": 138000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/37379"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "팔지방분해주사 컷주사",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "22,000원 (VAT 포함)",
+        "low": 22000,
+        "high": 22000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/9592"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "허벅지지방분해주사 컷주사",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "22,000원 (VAT 포함)",
+        "low": 22000,
+        "high": 22000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/9590"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "종아리컷주사",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "22,000원 (VAT 포함)",
+        "low": 22000,
+        "high": 22000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/9577"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "복부컷주사",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "22,000원 (VAT 포함)",
+        "low": 22000,
+        "high": 22000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/9616"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "광대컷주사",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "22,000원 (VAT 포함)",
+        "low": 22000,
+        "high": 22000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/9635"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "튠페이스",
+      "category": "리프팅",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "138,000원 (VAT 포함)",
+        "low": 138000,
+        "high": 138000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/9632"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "원데이리프팅",
+      "category": "리프팅",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "1,100,000원 (정가 1,430,000원, 23% 할인, VAT 포함)",
+        "low": 1100000,
+        "high": 1430000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/9688"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "튠바디 지방분해주사 컷주사",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "302,000원 (VAT 포함)",
+        "low": 302000,
+        "high": 302000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/37415"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "브이컷주사 (홈페이지 5월 이벤트)",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "47% 할인",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://ulinebody.com"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "팔뚝/복부/허벅지 컷주사 (홈페이지 5월 이벤트)",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "49% 할인",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://ulinebody.com"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "종아리컷주사 (홈페이지 5월 이벤트)",
+      "category": "지방성형",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "25% 할인",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://ulinebody.com"
+      },
+      "verification_status": "verified"
+    }
+  ],
+  "crawl_meta": {
+    "status": "success",
+    "error_message": null,
+    "sources_used": [
+      "https://m.place.naver.com/hospital/37695352",
+      "https://ulinebody.com",
+      "https://ulinebody.com/doctors.php",
+      "https://ulinebody.com/equipment.php",
+      "https://www.instagram.com/ulineclinic__official/",
+      "https://blog.naver.com/uline_clinic",
+      "https://pf.kakao.com/_YxchQM",
+      "https://www.youtube.com/channel/UCPTrSYen42mN4azyIBYgrwA",
+      "https://www.gangnamunni.com/hospitals/826"
+    ],
+    "crawl_date": "2026-05-26",
+    "agent_version": null,
+    "notes": [
+      "특허받은 '컷주사'(지방분해주사)가 핵심 시술 — 미국/한국 특허 다수, 동물실험 효과 입증",
+      "강남언니 후기 10,021건·평점 9.7 — 압도적 활성도. 이벤트 16건 운영 중",
+      "바비톡·여신티켓·성예사 미등록 — 강남언니 단독 광고 전략. 타 플랫폼 영업 기회",
+      "네이버 플레이스(수 10:00-19:00)와 강남언니(수 휴진) 영업시간 불일치 — 최근 수요일 진료 시작 가능성",
+      "보유 장비 4종이 모두 진단·분석 장비(3D스캐너, 메타뷰, 인바디, 뇌파맥검사기) — 주사/리프팅 중심이라 치료 장비보다 정밀 진단 강조",
+      "인스타 별도 리뷰 계정(ulineclinic_review) 운영 — SNS 마케팅 적극적"
+    ],
+    "tool_calls_approx": 30
+  },
+  "run_meta": {
+    "model": null,
+    "turns": null,
+    "total_cost_usd": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "elapsed_seconds": null,
+    "stream_error": null
+  }
+}

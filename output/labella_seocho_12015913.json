@@ -1,0 +1,604 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-12015913",
+      "naver_place_url": "https://m.place.naver.com/hospital/12015913/home",
+      "naver_place_id": "12015913"
+    },
+    "identity_verification": {
+      "status": "match",
+      "notes": "네이버 플레이스 상호 '맑고고운라벨라의원' = 입력 hospital_name 일치"
+    },
+    "name": {
+      "official": "맑고고운라벨라의원",
+      "input": "맑고고운라벨라의원"
+    },
+    "address": {
+      "sido": "서울",
+      "sigungu": "서초구",
+      "eupmyeondong": "서초동",
+      "road": "강남대로 455",
+      "detail": "태영데시앙루브 3층 304호",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "0507-1362-9567",
+      "email": "ogxyy@hanmail.net",
+      "fax": null
+    },
+    "business": {
+      "specialty": "피부과·성형외과·가정의학과",
+      "business_no": "642-01-01872",
+      "opened_at": null
+    },
+    "operations": {
+      "business_hours": "월·금 10:00-20:00 (점심 13:00-14:00), 화·수·목 10:00-19:00 (점심 13:00-14:00), 토 09:00-14:00, 일 정기휴무 / 100% 예약제 운영",
+      "parking": "유료 주차 가능 (30분당 3,000원, 최대 13,000원)",
+      "accessibility": "신분당선 신논현역 7번 출구 43m / 9호선 신논현역 8번 출구 도보 2분",
+      "facilities": ["예약", "무선 인터넷", "남/녀 화장실 구분", "주차"]
+    },
+    "branches": {
+      "type": "single",
+      "network_group": null,
+      "this_branch_name": null,
+      "sibling_branches": null
+    },
+    "languages": {
+      "supported": ["ko"],
+      "detection_evidence": [
+        {"method": "body_text", "value": "홈페이지 한국어 전용 운영 확인, 다국어 전환 없음"}
+      ]
+    }
+  },
+  "doctors": [
+    {
+      "name": "조현진",
+      "role": "원장",
+      "representative": true,
+      "specialty": "피부과·성형외과",
+      "is_specialist": null,
+      "introduction": "강남·신논현역에서 20년째 진료 중인 원장. 점제거·문신제거·흉터치료·안면마비·무통 필러·클라리프팅 전문. 블로그·유튜브(뷰티렐라tv)·인스타를 원장 목소리로 직접 운영.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": null,
+      "society": null,
+      "awards": null,
+      "consultation_areas": ["점제거", "문신·아이라인제거", "흉터치료", "클라리프팅", "안면신경마비", "필러", "보톡스", "리프팅", "스킨부스터"],
+      "verification_status": "verified"
+    }
+  ],
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/12015913/home",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": 497,
+        "review_blog_count": 1088,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "12015913",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "방문자 리뷰 497, 블로그 리뷰 1,088. 대표 키워드: 점제거·아이라인제거·흉터치료·클라리프팅·안면마비"
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "http://labellaclinic.com/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 18,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "WordPress 기반. 이벤트 게시판 18개 항목. 메뉴: 라벨라소개·커뮤니티·라벨라시그니처·필러보톡스·피부미용·콜라겐부스터·리프팅·안면신경마비. 사업자 642-01-01872, 대표 조현진. 한국어 단일 언어 운영."
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/labellaclinic21/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "labellaclinic21",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "계정 @labellaclinic21. 카카오채널 소식에서 인스타 URL 확인. 홈페이지 footer에도 동일 링크. 로그인 없이 팔로워/게시물 수 미확인. 원장 개인 계정(@dr_jangin)도 별도 운영."
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": "https://blog.naver.com/dr_jangin",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 222,
+        "post_count": null,
+        "last_post_at": "2026-05-22",
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "dr_jangin",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "블로그 ID: dr_jangin. 이웃 222명. 전체 누적 방문 164,520. 최신글 2026-05-22 '[원장칼럼] 20대 추천 시술 정리'. 활발히 운영 중. 홈페이지에는 ogxyy 블로그도 연결되어 있음(별도 공식 블로그 가능성). 원장이 직접 작성."
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_xeGWJE",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": 14,
+        "review_blog_count": 335,
+        "follower_count": 10073,
+        "post_count": null,
+        "last_post_at": "2026-05-01",
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "_xeGWJE",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "공식채널. 친구 10,073명. 카카오맵 후기 14건, 블로그 리뷰 335건. 5월 특별 이벤트 소식 게시(써마지 FLX, 엔진리프팅, 블레싱 레이저, 리투오, 콜샤인 등 가격 공개). 간편채팅 메뉴 운영."
+    },
+    {
+      "channel_type": "youtube",
+      "category": "sns",
+      "url": "https://www.youtube.com/@beautyrellatv",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 8010,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "@beautyrellatv",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "채널명 '뷰티렐라tv'. 구독자 8,010명(8.01천명). Shorts 다수. 게시물 탭에서 버츄RF 도입 언급 확인. 원장 직접 운영."
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "site:gangnamunni.com/hospitals 검색 결과에 맑고고운라벨라의원 미등록 확인."
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "site:web.babitalk.com/hospitals 검색 결과에 맑고고운라벨라의원 미등록 확인."
+    },
+    {
+      "channel_type": "yeoshin",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "site:yeoshin.co.kr/hospitals 검색 결과에 맑고고운라벨라의원 미등록 확인."
+    },
+    {
+      "channel_type": "sungyesa",
+      "category": "advertising",
+      "url": "https://sungyesa.com/hlist/4566",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": 0,
+        "id_in_platform": "4566",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "성예사에 '라벨라의원 서초점'으로 등록됨. 주소·전화 일치 확인. 후기·견적 비용 공유 게시물 다수 존재. 페이지 403 반환으로 상세 후기 수 미확인."
+    }
+  ],
+  "products": [
+    {
+      "raw_name": "리쥬란힐러",
+      "matched_name_kr": "리쥬란 힐러",
+      "matched_name_en": "Rejuran Healer",
+      "category": "스킨부스터",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "http://labellaclinic.com/%EB%9D%BC%EB%B2%A8%EB%9D%BC%EC%9D%B4%EB%B2%A4%ED%8A%B8/?vid=10", "evidence": "이벤트 게시판 카테고리 '리쥬란힐러'"},
+        {"channel": "blog_naver", "url": "https://m.blog.naver.com/dr_jangin", "evidence": "[원장칼럼] 임신 전, 임신 중 시술, 필러, 보톡스, 스킨부스터를 받아도 될까?"},
+        {"channel": "kakao_channel", "url": "https://pf.kakao.com/_xeGWJE", "evidence": "간편채팅 메뉴 '✍🏻필러*보톡스 주의사항'"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "쥬베룩",
+      "matched_name_kr": "쥬베룩",
+      "matched_name_en": "Juvelook",
+      "category": "스킨부스터",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "http://labellaclinic.com/%ec%a5%ac%eb%b2%a0%eb%a3%a9/", "evidence": "홈페이지 메뉴 '콜라겐부스터' - 쥬베룩 페이지 존재"},
+        {"channel": "blog_naver", "url": "https://drjangin.com/%eb%a6%ac%ec%a5%ac%eb%9e%80-%ec%a5%ac%eb%b2%a0%eb%a3%a9-%ec%86%90%ec%a3%bc%ec%82%ac-%ec%9d%b4%ec%a0%9c-%eb%b0%94%eb%8a%98-%ec%95%88-%ec%b0%94%eb%9f%ac%eb%8f%84-%eb%90%a9%eb%8b%88%eb%8b%a4-feat/1502/", "evidence": "리쥬란 쥬베룩 손주사? 이제 바늘 안 찔러도 됩니다. (feat. 큐어젯)"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리투오",
+      "matched_name_kr": "엘라비에 리투오",
+      "matched_name_en": "Elravie Rituo",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "kakao_channel", "url": "https://pf.kakao.com/_xeGWJE", "evidence": "5월 이벤트: 리투오(동종) 1회 100만원 / 3회 240만원"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "equipment": [
+    {
+      "raw_name": "써마지 FLX",
+      "matched_name_kr": "써마지 FLX",
+      "matched_name_en": "Thermage FLX",
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "kakao_channel", "url": "https://pf.kakao.com/_xeGWJE", "evidence": "5월 이벤트: 써마지 300샷+리니어지 300샷 120만원, 써마지 600샷+리니어지 300샷 220만원"},
+        {"channel": "blog_naver", "url": "https://m.blog.naver.com/dr_jangin", "evidence": "원장 칼럼 40대50대 피부관리 추천 시술 언급"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "버츄RF",
+      "matched_name_kr": "버츄RF",
+      "matched_name_en": "Virtue RF",
+      "category": "리프팅 / 재생",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "youtube", "url": "https://www.youtube.com/@beautyrellatv", "evidence": "유튜브 게시물: '새식구 버츄RF가 들어왔습니다'"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "포텐자",
+      "matched_name_kr": "포텐자",
+      "matched_name_en": "POTENZA",
+      "category": "리프팅 / 재생",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://drjangin.com/%ed%8f%ac%ed%85%90%ec%9e%90-%ed%8e%8c%ed%95%91%ed%8c%81-mts-%ec%9d%b8%ec%a0%9d%ed%84%b0-%ec%8b%9c%ec%88%a0%ec%99%80-%ec%b0%a8%ec%9d%b4%eb%8a%94-%ec%8a%a4%ed%82%a8%eb%b6%80%ec%8a%a4%ed%84%b0/1041/", "evidence": "포텐자 펌핑팁 – MTS, 인젝터 시술와 차이는? (스킨부스터 주입 방식) 칼럼"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "LDM물방울리프팅",
+      "matched_name_kr": "LDM 물방울 리프팅",
+      "matched_name_en": "LDM (Local Dynamic Micro-massage)",
+      "category": "리프팅 / 스킨케어",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "http://labellaclinic.com/%EB%9D%BC%EB%B2%A8%EB%9D%BC%EC%9D%B4%EB%B2%A4%ED%8A%B8/", "evidence": "이벤트 게시판 카테고리 'LDM물방울리프팅'"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "treatments": [
+    {
+      "treatment_name": "써마지 FLX 300샷 + 리니어지 300샷",
+      "category": "리프팅",
+      "linked_equipment": "써마지 FLX",
+      "linked_product": null,
+      "price": {
+        "text": "120만원 (수면마취 미포함)",
+        "low": 1200000,
+        "high": 1200000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 1,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "kakao_channel",
+        "url": "https://pf.kakao.com/_xeGWJE"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "써마지 FLX 600샷 + 리니어지 300샷",
+      "category": "리프팅",
+      "linked_equipment": "써마지 FLX",
+      "linked_product": null,
+      "price": {
+        "text": "220만원 (수면마취 포함 + 이중턱 벨라인 주사 1회 포함)",
+        "low": 2200000,
+        "high": 2200000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 1,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "kakao_channel",
+        "url": "https://pf.kakao.com/_xeGWJE"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "엔진리프팅",
+      "category": "리프팅",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "1회 40만원 / 5회 150만원",
+        "low": 400000,
+        "high": 400000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "kakao_channel",
+        "url": "https://pf.kakao.com/_xeGWJE"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "블레싱 레이저",
+      "category": "재생",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "1회 100만원 / 3회 250만원",
+        "low": 1000000,
+        "high": 1000000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "kakao_channel",
+        "url": "https://pf.kakao.com/_xeGWJE"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "콜샤인(이종) 콜라겐주사",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "1회 80만원 / 3회 150만원",
+        "low": 800000,
+        "high": 800000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "kakao_channel",
+        "url": "https://pf.kakao.com/_xeGWJE"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "리투오(동종) 콜라겐주사",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "엘라비에 리투오",
+      "price": {
+        "text": "1회 100만원 / 3회 240만원",
+        "low": 1000000,
+        "high": 1000000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": "2026-05-01 ~ 2026-05-31"
+      },
+      "source": {
+        "channel": "kakao_channel",
+        "url": "https://pf.kakao.com/_xeGWJE"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "실루엣 소프트 (실리프팅)",
+      "category": "리프팅",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "homepage",
+        "url": "http://labellaclinic.com/%ec%8b%a4%eb%a3%a8%ec%97%a3-%ec%86%8c%ed%94%84%ed%8a%b8/"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "클라리프팅",
+      "category": "리프팅",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "naver_place",
+        "url": "https://m.place.naver.com/hospital/12015913/information"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "LDM물방울리프팅",
+      "category": "리프팅 / 스킨케어",
+      "linked_equipment": "LDM 물방울 리프팅",
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": null,
+      "source": {
+        "channel": "homepage",
+        "url": "http://labellaclinic.com/%EB%9D%BC%EB%B2%A8%EB%9D%BC%EC%9D%B4%EB%B2%A4%ED%8A%B8/"
+      },
+      "verification_status": "verified"
+    }
+  ],
+  "crawl_meta": {
+    "status": "success",
+    "error_message": null,
+    "sources_used": [
+      "https://m.place.naver.com/hospital/12015913/home",
+      "https://m.place.naver.com/hospital/12015913/information",
+      "http://labellaclinic.com/",
+      "http://labellaclinic.com/%eb%b3%91%ec%9b%90%ec%86%8c%ea%b0%9c/",
+      "http://labellaclinic.com/%ec%a5%ac%eb%b2%a0%eb%a3%a9/",
+      "http://labellaclinic.com/%ec%8b%a4%eb%a3%a8%ec%97%a3-%ec%86%8c%ed%94%84%ed%8a%b8/",
+      "http://labellaclinic.com/%EB%9D%BC%EB%B2%A8%EB%9D%BC%EC%9D%B4%EB%B2%A4%ED%8A%B8/",
+      "http://labellaclinic.com/%eb%9d%bc%eb%b2%a8%eb%9d%bc%ec%9d%b4%eb%b2%a4%ed%8a%b8/?vid=16",
+      "http://labellaclinic.com/%eb%9d%bc%eb%b2%a8%eb%9d%bc%ec%9d%b4%eb%b2%a4%ed%8a%b8/?vid=30",
+      "https://m.blog.naver.com/dr_jangin",
+      "https://www.youtube.com/@beautyrellatv",
+      "https://www.instagram.com/dr_jangin/",
+      "https://www.instagram.com/labellaclinic21/",
+      "https://pf.kakao.com/_xeGWJE",
+      "https://sungyesa.com/hlist/4566",
+      "https://www.gangnamunni.com/hospitals (검색 결과 - 미등록 확인)",
+      "https://web.babitalk.com/hospitals (검색 결과 - 미등록 확인)",
+      "https://www.yeoshin.co.kr/hospitals (검색 결과 - 미등록 확인)"
+    ],
+    "crawl_date": "2026-05-26",
+    "agent_version": null,
+    "notes": [
+      "강남언니·바비톡·여신티켓 3채널 모두 미등록 — 광고채널 진입 여지 큼",
+      "성예사 등록(id=4566, '라벨라의원 서초점'). 후기 다수 존재",
+      "카카오채널 친구 10,073명, 유튜브 8,010명 구독자 — SNS 자체 채널 활성도 높음",
+      "원장(조현진)이 블로그·유튜브·인스타·카카오를 직접 운영하는 1인 미디어 전략",
+      "2026-05-31까지 써마지 FLX, 엔진리프팅, 블레싱 레이저, 리투오·콜샤인 이벤트 진행 중",
+      "진료과목: 피부과·성형외과·가정의학과. 주요 시그니처: 점제거·문신제거·흉터·클라리프팅·안면마비·무통 필러",
+      "한국어 단일 언어 운영 — 다국어/K-뷰티 인바운드 채널 없음",
+      "100% 예약제 운영"
+    ],
+    "tool_calls_approx": 35
+  },
+  "run_meta": {
+    "model": "claude-sonnet-4-6",
+    "turns": null,
+    "total_cost_usd": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "elapsed_seconds": null,
+    "stream_error": null
+  }
+}

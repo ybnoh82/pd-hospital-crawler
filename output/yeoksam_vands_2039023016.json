@@ -1,0 +1,891 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-2039023016",
+      "naver_place_url": "https://m.place.naver.com/hospital/2039023016",
+      "naver_place_id": "2039023016"
+    },
+    "identity_verification": {
+      "status": "match",
+      "notes": null
+    },
+    "name": {
+      "official": "역삼밴스피부과의원",
+      "input": "역삼밴스피부과의원"
+    },
+    "address": {
+      "sido": "서울",
+      "sigungu": "강남구",
+      "eupmyeondong": "역삼동",
+      "road": "서울특별시 강남구 테헤란로 116 동경빌딩 1, 2층",
+      "detail": "동경빌딩 1, 2층",
+      "latitude": 37.4984921,
+      "longitude": 127.0305483
+    },
+    "contact": {
+      "phone": "02-6956-0363",
+      "email": null,
+      "fax": null
+    },
+    "business": {
+      "specialty": "피부과",
+      "business_no": "852-22-02115",
+      "opened_at": null
+    },
+    "operations": {
+      "business_hours": "평일 09:00~20:00 / 토·일 09:00~18:00 / 점심시간 없음",
+      "parking": "주차가능 (무료). 동경빌딩 지상주차장. 주차장 협소하여 대중교통 권장.",
+      "accessibility": "휠체어 출입 가능, 화장실 휠체어 이용가능, 출입구 휠체어 이용가능",
+      "facilities": ["단체 이용 가능", "예약", "무선 인터넷", "대기공간", "남/녀 화장실 구분", "화장실 휠체어 이용가능", "출입구 휠체어 이용가능", "간편결제"]
+    },
+    "branches": {
+      "type": "branch",
+      "network_group": "밴스의원",
+      "this_branch_name": "역삼점",
+      "sibling_branches": [
+        {"name": "강남점", "url": "https://gangnam.vandsclinics.com/", "naver_place_id": null, "address": null},
+        {"name": "신사점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "용산점", "url": "https://yongsan.vandsclinic.co.kr/", "naver_place_id": null, "address": null},
+        {"name": "명동점", "url": "https://myeongdong.vandsclinic.co.kr/", "naver_place_id": null, "address": null},
+        {"name": "동탄점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "판교점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "대전점", "url": null, "naver_place_id": null, "address": null},
+        {"name": "부산점", "url": null, "naver_place_id": null, "address": null}
+      ]
+    },
+    "languages": {
+      "supported": ["ko", "en", "zh-CN", "zh-TW", "th", "vi", "ru", "mn"],
+      "detection_evidence": [
+        {"method": "path_pattern", "value": "yeoksamskincn.vandsclinics.com (중국어 간체), yeoksamskintw.vandsclinics.com (번체), yeoksamskinth.vandsclinics.com (태국어), yeoksamskinmn.vandsclinics.com (몽골어)"},
+        {"method": "body_text", "value": "이벤트 페이지 이미지: '글로벌 통역사가 상주합니다' + 미국/베트남/중국/태국/러시아 국기 표시"}
+      ]
+    }
+  },
+
+  "doctors": [
+    {
+      "name": "양시영",
+      "role": "대표원장",
+      "representative": true,
+      "specialty": "피부과",
+      "is_specialist": 1,
+      "introduction": "한림대 의대 출신. 대한피부과학회 등 6개 학회 정회원.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "한림대학교 의과대학",
+      "career": null,
+      "society": ["대한피부과학회", "대한피부레이저학회"],
+      "awards": null,
+      "consultation_areas": ["리프팅", "보톡스", "색소"],
+      "verification_status": "inferred"
+    },
+    {
+      "name": "김다경",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "한양대학교",
+      "career": ["한양대학교병원 수련의"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "한성찬",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": ["연세대학교 학사", "강원대학교 석사"],
+      "career": null,
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "이유정",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "한양대학교",
+      "career": ["한양대학교병원 수련의"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "박세환",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "인제대학교 의과대학",
+      "career": null,
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "위미림",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "한양대학교",
+      "career": ["한양대학교병원 수련의"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "박윤성",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "동아대학교 의과대학",
+      "career": null,
+      "society": ["대한미용성형레이저의학회"],
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "임준형",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "한림대학교 의과대학",
+      "career": null,
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "강명지",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "경희대학교",
+      "career": ["가톨릭중앙의료원 수련의"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "이지은",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "고려대학교 의학과",
+      "career": null,
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    }
+  ],
+
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/2039023016",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": 423,
+        "review_blog_count": 698,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "2039023016",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "강남역 1번 출구 156m. 대표 키워드: 강남역피부과, 울쎄라, 보톡스, 레이저제모, 써마지. 소개란에 장비·시술 전체 목록 기재."
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "https://yeoksamskin.vandsclinics.com/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "리다이렉트 체인: yeoksam.vandsclinic.co.kr → yeoksamskin.vandsclinic.co.kr → yeoksamskin.vandsclinics.com. 다국어 서브도메인 운영(CN/TW/TH/MN). 오픈특가 이벤트 진행 중."
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/vands_clinic/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 3924,
+        "post_count": 1255,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "vands_clinic",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "브랜드 공용 계정 (역삼점 전용 아님). 별도로 @vandsgangnamcentral (강남점), @vandsclinicglobal (글로벌, 44K팔로워) 존재."
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "네이버 플레이스에 블로그 링크 미등록. 검색에서도 역삼점 전용 블로그 미발견."
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_xijxgxon",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "_xijxgxon",
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "홈페이지에서 카카오톡 상담 링크로 발견."
+    },
+    {
+      "channel_type": "youtube",
+      "category": "sns",
+      "url": "https://www.youtube.com/@vandsclinic",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "vandsclinic",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "브랜드 공용 유튜브 채널. curl로 구독자 수 추출 실패 (og:description 미포함)."
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "역삼점 미등록. 같은 네트워크의 밴스모자이너의원(hospitals/7434)만 등록."
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "WebSearch 및 site: 검색에서 역삼점 미발견."
+    },
+    {
+      "channel_type": "yeoshin",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "검색 결과에 '역삼밴스의원' 타이틀이 노출되나 구체 병원 페이지 URL 확보 실패."
+    },
+    {
+      "channel_type": "sungyesa",
+      "category": "advertising",
+      "url": "https://sungyesa.com/hlist/295920",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "295920",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "URL 발견되었으나 WebFetch 403 차단으로 상세 메타 미확인."
+    }
+  ],
+
+  "products": [
+    {
+      "raw_name": "리쥬란힐러",
+      "matched_name_kr": "리쥬란 힐러",
+      "matched_name_en": "Rejuran Healer",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 리쥬란힐러/밴스란힐러"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "쥬베룩",
+      "matched_name_kr": "쥬베룩",
+      "matched_name_en": "Juvelook",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 쥬베룩/쥬베룩볼륨/물광주사"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "쥬베룩볼륨",
+      "matched_name_kr": "쥬베룩 볼륨",
+      "matched_name_en": "Juvelook Volume",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 쥬베룩/쥬베룩볼륨/물광주사"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "스컬트라",
+      "matched_name_kr": "스컬트라",
+      "matched_name_en": "Sculptra",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 스컬트라"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "셀르디엠",
+      "matched_name_kr": "셀르디엠",
+      "matched_name_en": "Cellrediam",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 셀르디엠"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리즈네",
+      "matched_name_kr": "리즈네",
+      "matched_name_en": "Lizne",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 리즈네"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "레디어스",
+      "matched_name_kr": "래디어스",
+      "matched_name_en": "Radiesse",
+      "category": "스킨부스터",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 레디어스 리니어지리프팅 / 레디어스"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "보톡스",
+      "matched_name_kr": "보톡스",
+      "matched_name_en": "Botox",
+      "category": "톡신",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 주름보톡스 사각턱보톡스 승모근/종아리 보톡스 침샘보톡스 목주름보톡스 스킨보톡스. 키워드: 보톡스"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "밴스란힐러",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 리쥬란힐러/밴스란힐러"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "콜라스터",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 콜라스터"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리바이브",
+      "matched_name_kr": "벨로테로 리바이브 스킨부스터",
+      "matched_name_en": "Belotero Revive Skinbooster",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/product", "evidence": "시술소개 스킨부스터: 리바이브"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "리투오",
+      "matched_name_kr": "엘라비에 리투오",
+      "matched_name_en": "Elravie Rituo",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/product", "evidence": "시술소개 스킨부스터: 리투오"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "코어톡스",
+      "matched_name_kr": "코어톡스",
+      "matched_name_en": "Coretox",
+      "category": "톡신",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/product", "evidence": "시술소개 보톡스: 코어톡스 주름보톡스, 사각턱보톡스"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "제오민",
+      "matched_name_kr": "제오민",
+      "matched_name_en": "Xeomin / Bocouture",
+      "category": "톡신",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/product", "evidence": "시술소개 보톡스: 제오민 주름보톡스, 사각턱보톡스, 스킨보톡스"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "equipment": [
+    {
+      "raw_name": "울쎄라피프라임",
+      "matched_name_kr": "울쎄라피 프라임",
+      "matched_name_en": "Ultherapy Prime",
+      "category": "리프팅",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 울쎄라피프라임"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "써마지FLX",
+      "matched_name_kr": "써마지 FLX",
+      "matched_name_en": "Thermage FLX",
+      "category": "리프팅·타이트닝",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 써마지FLX. 키워드: 써마지"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "온다리프팅",
+      "matched_name_kr": "온다",
+      "matched_name_en": "ONDA",
+      "category": "리프팅",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 온다리프팅"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "울쎄라리프팅",
+      "matched_name_kr": "울쎄라",
+      "matched_name_en": "Ulthera",
+      "category": "리프팅",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 울쎄라리프팅. 키워드: 울쎄라"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "슈링크유니버스",
+      "matched_name_kr": "슈링크",
+      "matched_name_en": "Shrink",
+      "category": "리프팅",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 슈링크유니버스"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "피코슈어",
+      "matched_name_kr": "피코슈어",
+      "matched_name_en": "PicoSure",
+      "category": "색소",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 피코슈어"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "피코플러스",
+      "matched_name_kr": "피코플러스",
+      "matched_name_en": "PicoPlus",
+      "category": "색소",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 피코플러스"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "올리지오리프팅",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 올리지오리프팅"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "포텐자",
+      "matched_name_kr": "포텐자",
+      "matched_name_en": "POTENZA",
+      "category": "리프팅 / 재생",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 포텐자레이저"},
+        {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/product", "evidence": "시술소개: 포텐자 (모공/기미/여드름/펌핑)"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "인모드 FX",
+      "matched_name_kr": "인모드 포마/FX",
+      "matched_name_en": "InMode Forma / FX",
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 인모드리프팅"},
+        {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/product", "evidence": "시술소개 리프팅: 인모드 FX, FORMA"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "세르프",
+      "matched_name_kr": "세르프",
+      "matched_name_en": "SERF",
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 세르프리프팅"},
+        {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/product", "evidence": "시술소개 리프팅: 세르프"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "LDM관리",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: LDM관리"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "티타늄리프팅",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 1,
+      "sources": [
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/2039023016", "evidence": "소개란: 티타늄리프팅"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "treatments": [
+    {
+      "treatment_name": "피코토닝 1+1",
+      "category": "색소",
+      "linked_equipment": "피코슈어",
+      "linked_product": null,
+      "price": {"text": "9,900원/회 (정가 18,000원, 6회 구좌 조건, VAT별도)", "low": 9900, "high": 9900, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 6, "duration_months": 6, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "리쥬란힐러 2cc",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "리쥬란 힐러",
+      "price": {"text": "13.5만원 (2cc, 6회 구좌 조건, VAT별도)", "low": 135000, "high": 135000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 6, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "울쎄라피프라임 300샷",
+      "category": "리프팅",
+      "linked_equipment": "울쎄라피 프라임",
+      "linked_product": null,
+      "price": {"text": "80만원 (정가 150만원, VAT별도)", "low": 800000, "high": 800000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "써마지 300샷",
+      "category": "리프팅",
+      "linked_equipment": "써마지 FLX",
+      "linked_product": null,
+      "price": {"text": "89만원 (VAT별도)", "low": 890000, "high": 890000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "울쎄라 300샷",
+      "category": "리프팅",
+      "linked_equipment": "울쎄라",
+      "linked_product": null,
+      "price": {"text": "59만원 (VAT별도)", "low": 590000, "high": 590000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "온다리프팅 10kJ",
+      "category": "리프팅",
+      "linked_equipment": "온다",
+      "linked_product": null,
+      "price": {"text": "4.9만원 (VAT별도)", "low": 49000, "high": 49000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "포텐자 얼굴전체 1회",
+      "category": "리프팅 / 재생",
+      "linked_equipment": "포텐자",
+      "linked_product": null,
+      "price": {"text": "4.9만원 (VAT별도)", "low": 49000, "high": 49000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "피코슈어토닝 1회",
+      "category": "색소",
+      "linked_equipment": "피코슈어",
+      "linked_product": null,
+      "price": {"text": "2.9만원 (VAT별도)", "low": 29000, "high": 29000, "unit": "회", "currency": "KRW"},
+      "package": {"sessions": 1, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "주름보톡스",
+      "category": "톡신",
+      "linked_equipment": null,
+      "linked_product": "보톡스",
+      "price": {"text": "900원/unit (정가 1,500원, VAT별도)", "low": 900, "high": 900, "unit": "unit", "currency": "KRW"},
+      "package": {"sessions": null, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "얼굴점제거 (2mm이하)",
+      "category": "색소",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": "100원/개 (VAT별도)", "low": 100, "high": 100, "unit": "개", "currency": "KRW"},
+      "package": {"sessions": null, "duration_months": null, "event_period": "2026-05-01 ~ 2026-05-31"},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "바디제로팻",
+      "category": "다이어트",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {"text": null, "low": null, "high": null, "unit": null, "currency": "KRW"},
+      "package": {"sessions": null, "duration_months": null, "event_period": null},
+      "source": {"channel": "homepage", "url": "https://yeoksamskin.vandsclinics.com/web/event"},
+      "verification_status": "verified"
+    }
+  ],
+
+  "crawl_meta": {
+    "status": "success",
+    "error_message": null,
+    "sources_used": [
+      "https://m.place.naver.com/hospital/2039023016",
+      "https://m.place.naver.com/hospital/2039023016/information",
+      "https://yeoksamskin.vandsclinics.com/",
+      "https://yeoksamskin.vandsclinics.com/web/sub/doctor",
+      "https://yeoksamskin.vandsclinics.com/web/sub/location",
+      "https://www.instagram.com/vands_clinic/",
+      "https://www.youtube.com/@vandsclinic",
+      "https://www.gangnamunni.com/search?q=역삼밴스피부과",
+      "https://yeoksamskin.vandsclinics.com/web/product",
+      "https://yeoksamskin.vandsclinics.com/web/event",
+      "https://yeoksamskin.vandsclinics.com/web/etc/noinsuPrice"
+    ],
+    "crawl_date": "2026-05-26",
+    "agent_version": "skill-2026-05-26",
+    "notes": [
+      "밴스의원 다지점 네트워크 (강남/역삼/신사/용산/명동/동탄/판교/대전/부산/제주 등 8개+ 지점)",
+      "강남언니·바비톡 역삼점 미등록 — 같은 네트워크 밴스모자이너의원만 등록. 역삼점 신규 광고채널 영업 기회",
+      "다국어 홈페이지 운영 (중간체/번체/태국어/몽골어) — 글로벌 인바운드 시장 타겟",
+      "토·일요일 모두 진료 + 점심시간 없음 — 접근성 높은 운영",
+      "장비 보유량 매우 많음 (울쎄라피프라임, 써마지FLX, 온다, 올리지오, 슈링크, 포텐자, 피코슈어, 피코플러스 등 15종+)",
+      "5월 오픈특가 이벤트 진행 중 — 울쎄라피프라임 300샷 80만원(정가 150만원), 피코토닝 1+1 9,900원 등 공격적 가격",
+      "글로벌 통역사 상주 (영어/베트남어/중국어/태국어/러시아어) — K-뷰티 인바운드 가치 매우 높음"
+    ],
+    "tool_calls_approx": 22
+  },
+
+  "run_meta": {
+    "model": null,
+    "turns": null,
+    "total_cost_usd": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "elapsed_seconds": null,
+    "stream_error": null
+  }
+}

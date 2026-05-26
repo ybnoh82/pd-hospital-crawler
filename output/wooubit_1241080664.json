@@ -1,0 +1,841 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-1241080664",
+      "naver_place_url": "https://m.place.naver.com/hospital/1241080664",
+      "naver_place_id": "1241080664"
+    },
+    "identity_verification": {
+      "status": "match",
+      "notes": null
+    },
+    "name": {
+      "official": "우유빛의원",
+      "input": "우유빛의원"
+    },
+    "address": {
+      "sido": "서울",
+      "sigungu": "강남구",
+      "eupmyeondong": "논현동",
+      "road": "서울특별시 강남구 봉은사로 119 성옥빌딩 1층",
+      "detail": "성옥빌딩 1층",
+      "latitude": 37.5054214,
+      "longitude": 127.026705
+    },
+    "contact": {
+      "phone": "02-542-9993",
+      "email": null,
+      "fax": null
+    },
+    "business": {
+      "specialty": "피부과, 성형외과",
+      "business_no": null,
+      "opened_at": null
+    },
+    "operations": {
+      "business_hours": "월~금 10:00~21:00 / 토 10:00~17:00 / 일·공휴일 휴진",
+      "parking": "주차가능 (무료). 1층 전용주차장 (대형SUV/카니발하이리무진 가능) + 건물 지하주차장 (제한높이 1.9M). 비수면 시술 최대 2시간, 수면 시술 최대 3시간 무료",
+      "accessibility": "휠체어 출입 가능, 화장실 휠체어 이용가능, 출입구 휠체어 이용가능, 장애인 주차구역",
+      "facilities": ["무선 인터넷", "남/녀 화장실 구분", "예약", "대기공간", "화장실 휠체어 이용가능", "출입구 휠체어 이용가능", "장애인 주차구역", "간편결제"]
+    },
+    "branches": {
+      "type": "single",
+      "network_group": null,
+      "this_branch_name": null,
+      "sibling_branches": null
+    },
+    "languages": {
+      "supported": ["ko", "en", "zh-CN", "zh-TW", "ja"],
+      "detection_evidence": [
+        {"method": "body_text", "value": "강남언니 병원 프로필: 중국어 간체 · 중국어 번체 · 일본어 · 영어 소통 가능"}
+      ]
+    }
+  },
+
+  "doctors": [
+    {
+      "name": "우민지",
+      "role": "대표원장",
+      "representative": true,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": "연세대 의대 출신. 저가 시술을 지양하며 맞춤형 안티에이징을 추구하는 우유빛의원 창립자.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "연세대학교 의과대학",
+      "career": ["에르네의원 진료원장", "톡스앤필 진료원장", "쁨클리닉 진료원장"],
+      "society": ["대한피부미용학회", "미용레이저학회", "미용웰빙학회", "비만체형학회"],
+      "awards": null,
+      "consultation_areas": ["리프팅", "스킨부스터", "안티에이징"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "배기환",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "피부과",
+      "is_specialist": null,
+      "introduction": "서울대 출신, 차의학전문대학원 석사.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": ["서울대학교", "차의학전문대학원(석사)"],
+      "career": ["조이피부과 원장", "엠아이병원 원장", "더이쁨풀의원 원장"],
+      "society": ["피부미용학회", "미용성형레이저학회", "레이저피부모발학회"],
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "박희진",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": "순천향대 의대 출신. REJURAN/BELOTERO Key Doctor.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "순천향대학교 의과대학",
+      "career": ["아이러브피부과", "포에버의원", "블리비의원"],
+      "society": ["IMS학회", "필러학회", "줄기세포성형학회", "REJURAN Key Dr.", "BELOTERO Key Dr."],
+      "awards": null,
+      "consultation_areas": ["스킨부스터", "필러"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "김윤지",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "가정의학과",
+      "is_specialist": 1,
+      "introduction": "연세대 가정의학과 전문의. 신촌세브란스병원 레지던트 수료.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "연세대학교(가정의학과 전문의)",
+      "career": ["신촌세브란스병원 레지던트"],
+      "society": ["가정의학과의사회", "피부미용학회"],
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "최영재",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": "대구가톨릭대 의대 출신.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "대구가톨릭대학교 의과대학",
+      "career": ["닥터디자이너의원 대구점"],
+      "society": ["미용성형레이저의학회", "레이저피부모발학회"],
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "남진기",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "마취",
+      "is_specialist": null,
+      "introduction": "인제대 의대 출신. 전신마취 1,000례 경력.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "인제대학교 의과대학",
+      "career": ["아이디병원 뷰플센터 센터장(전신마취 1,000례)"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": ["수면시술", "마취"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "이수상",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "성형외과",
+      "is_specialist": 1,
+      "introduction": "연세대 의대 의학박사. 강남구의사회 재무이사.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "연세대학교 의과대학(의학박사)",
+      "career": ["강남구의사회 재무이사"],
+      "society": ["대한성형외과학회", "국제성형외과학회", "미용성형레이저의학회"],
+      "awards": null,
+      "consultation_areas": ["성형외과"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "주서경",
+      "role": "부원장",
+      "representative": false,
+      "specialty": "산부인과",
+      "is_specialist": null,
+      "introduction": "연세대 의대 출신. 세브란스병원 산부인과 전공의.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "연세대학교 의과대학",
+      "career": ["세브란스병원 산부인과 전공의", "강남엔비의원 부원장"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "조중현",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": "중앙대 의대 출신.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "중앙대학교 의과대학",
+      "career": ["닥터소녀로 원장", "에르네 원장", "사적인아름다움지유 의원 원장"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "신상호",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "성형외과",
+      "is_specialist": null,
+      "introduction": "국립경상대 의대원 성형외과학 석사. 고신대/대동대 외래교수. 강남구 의료관광자문위원.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "국립경상대학교 의과대학원(성형외과학 석사)",
+      "career": ["고신대학교 외래교수", "대동대학교 외래교수", "강남구 의료관광자문위원"],
+      "society": ["대한성형외과의사회(상임이사)", "대한성형외과학회"],
+      "awards": null,
+      "consultation_areas": ["성형외과"],
+      "verification_status": "verified"
+    },
+    {
+      "name": "신동현",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": ["아이니크성형외과 원장", "닥터에버스홍대점 원장"],
+      "society": ["미용성형레이저의학회", "레이저피부모발학회"],
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "박지수",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": "건양대 의대 출신.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "건양대학교 의과대학",
+      "career": ["강남시안의원", "예쁨주의쁨의원", "테이아의원"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "남우연",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": "이화여대 의대 출신. 뉴욕 콜롬비아대학병원 연수.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "이화여자대학교 의과대학",
+      "career": ["서울아산대학병원 수련의", "한국원자력의학원 수련의", "뉴욕콜롬비아대학병원 연수"],
+      "society": ["미용성형레이저학회", "레이저피부모발학회"],
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "김태우",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": "서울대, 동국대 의대 출신.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": ["서울대학교", "동국대학교 의과대학"],
+      "career": ["메이퓨어 원장"],
+      "society": null,
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "신영혁",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "가정의학과",
+      "is_specialist": 1,
+      "introduction": "단국대 의대 가정의학과 전문의. 대한임상미용의학회 창립회원.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "단국대학교 의과대학(가정의학과 전문의)",
+      "career": ["리프트성형외과", "미클리닉", "센텀린의원"],
+      "society": ["대한임상미용의학회(창립회원)", "미용성형레이저의학회"],
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    },
+    {
+      "name": "황신상",
+      "role": "원장",
+      "representative": false,
+      "specialty": "피부미용",
+      "is_specialist": null,
+      "introduction": null,
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": null,
+      "career": ["닥터에버스 부원장", "블리비 부원장", "리엘르의원 부원장"],
+      "society": ["피부미용학회", "미용성형레이저의학회", "비만미용체형학회"],
+      "awards": null,
+      "consultation_areas": null,
+      "verification_status": "verified"
+    }
+  ],
+
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/1241080664",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": 918,
+        "review_blog_count": 105,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "1241080664",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "신논현역 3번 출구에서 189m. 대표 키워드: 신논현역피부과, 리쥬란힐러, 레이저, 스킨부스터, 리프팅"
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "https://wooubit.com",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "시술별 전용 페이지 운영 (/contents/rejuran, /contents/juvelook, /contents/umakaselifting 등). 의료진 16명 프로필 공개. 이미지 중심 구성으로 텍스트 정보 최소화."
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/wooubit/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 789,
+        "post_count": 111,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "wooubit",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": null
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": "https://blog.naver.com/wooubitclinic",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": "2026-05-22",
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "wooubitclinic",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "블로그명: 우유빛의원, 안티에이징의 시작. 총 방문수 29,698. 주 2~3회 포스팅 빈도."
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_xoapWG",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "_xoapWG",
+        "registered_at": null,
+        "is_active": null
+      },
+      "raw_notes": "WebSearch 결과에서 URL 발견. 상세 메타(팔로워 수 등) 미확인."
+    },
+    {
+      "channel_type": "youtube",
+      "category": "sns",
+      "url": "https://www.youtube.com/@wooubit0",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 264,
+        "post_count": 50,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "wooubit0",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "구독자 264명, 동영상 50개"
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": "https://www.gangnamunni.com/hospitals/5857",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 9.7,
+        "review_visitor_count": 3301,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 7,
+        "ad_active": 1,
+        "id_in_platform": "5857",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "고객평가우수병원 뱃지. 커뮤니티 46건. 다국어(중간체/번체/일/영) 소통 가능 표시."
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": "https://web.babitalk.com/hospitals/4529",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 4.9,
+        "review_visitor_count": 1068,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 7,
+        "ad_active": 1,
+        "id_in_platform": "4529",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "후기 1,068건, 이벤트 7개, 등록 의사 6명, 상담신청 7,427명. 전담회복실·여의사진료·전문의1명·주차가능 표시. 시술 카테고리: 필러, 리프팅, 보톡스, 피부, 제모, 기타쁘띠/피부."
+    },
+    {
+      "channel_type": "yeoshin",
+      "category": "advertising",
+      "url": "https://www.yeoshin.co.kr/hospitals/84997",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 10.0,
+        "review_visitor_count": 1,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": "84997",
+        "registered_at": null,
+        "is_active": 0
+      },
+      "raw_notes": "등록됨. '아직 여신티켓에서 활동하지 않는 병원'으로 표시. 시술이벤트 미운영."
+    },
+    {
+      "channel_type": "sungyesa",
+      "category": "advertising",
+      "url": "https://sungyesa.com/new/bbs/board.php?bo_table=hlist&wr_id=232259",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 4.0,
+        "review_visitor_count": 21,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "232259",
+        "registered_at": null,
+        "is_active": 1
+      },
+      "raw_notes": "참여자 21명, 전체 평점 4.0. 세부 평점: 의사친절 4.6, 상담전문 3.5, 직원친절 4.3, 병원시설 3.4, 수술점수 4.2"
+    }
+  ],
+
+  "products": [
+    {
+      "raw_name": "리쥬란힐러",
+      "matched_name_kr": "리쥬란 힐러",
+      "matched_name_en": "Rejuran Healer",
+      "category": "스킨부스터",
+      "mention_count": 5,
+      "sources": [
+        {"channel": "homepage", "url": "https://wooubit.com/contents/rejuran", "evidence": "환공포리쥬란 — 환공포 주의, 엠보가득 보장"},
+        {"channel": "gangnamunni", "url": "https://www.gangnamunni.com/events/79590", "evidence": "환공포 리쥬란힐러 275,000원 (정가 540,000원, 49% 할인)"},
+        {"channel": "blog_naver", "url": "https://m.blog.naver.com/PostView.naver?blogId=wooubitclinic&logNo=224296933537", "evidence": "리쥬란 효과와 주기, 관리 방법 시술 전 확인하기"},
+        {"channel": "naver_place", "url": "https://m.place.naver.com/hospital/1241080664", "evidence": "대표 키워드: 리쥬란힐러"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "쥬베룩",
+      "matched_name_kr": "쥬베룩",
+      "matched_name_en": "Juvelook",
+      "category": "스킨부스터",
+      "mention_count": 2,
+      "sources": [
+        {"channel": "homepage", "url": "https://wooubit.com/contents/juvelook", "evidence": "CELL 주사 — 눈밑꺼짐 개선 유형별 진단"},
+        {"channel": "gangnamunni", "url": "https://www.gangnamunni.com/events/83080", "evidence": "쥬베룩&자가혈 눈밑꺼짐주사 198,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "쥬베룩볼륨",
+      "matched_name_kr": "쥬베룩 볼륨",
+      "matched_name_en": "Juvelook Volume",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "gangnamunni", "url": "https://www.gangnamunni.com/events/97612", "evidence": "고정&재생 팔자주름 완성_팔자주름필러,쥬베룩볼륨,팔자전용실 550,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "스킨바이브",
+      "matched_name_kr": "스킨바이브",
+      "matched_name_en": "SkinVive by Juvederm",
+      "category": "스킨부스터",
+      "mention_count": 1,
+      "sources": [
+        {"channel": "gangnamunni", "url": "https://www.gangnamunni.com/events/150953", "evidence": "빛이 머금은 얼굴_티타늄리프팅&스킨바이브&스킨보톡스 440,000원"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "equipment": [
+    {
+      "raw_name": "울쎄라피프라임",
+      "matched_name_kr": "울쎄라피 프라임",
+      "matched_name_en": "Ultherapy Prime",
+      "category": "리프팅",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://wooubit.com/contents/umakaselifting", "evidence": "울쎄라2프라임 (우마카세 리프팅 장비)"},
+        {"channel": "gangnamunni", "url": "https://www.gangnamunni.com/events/125239", "evidence": "우마카세리프팅_울쎄라피프라임,써마지FLX,티타늄2 440,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "써마지FLX",
+      "matched_name_kr": "써마지 FLX",
+      "matched_name_en": "Thermage FLX",
+      "category": "리프팅·타이트닝",
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://wooubit.com/contents/umakaselifting", "evidence": "써마지FLX (우마카세 리프팅 장비)"},
+        {"channel": "gangnamunni", "url": "https://www.gangnamunni.com/events/125239", "evidence": "우마카세리프팅_울쎄라피프라임,써마지FLX,티타늄2 440,000원"}
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "티타늄2",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": null,
+      "mention_count": 3,
+      "sources": [
+        {"channel": "homepage", "url": "https://wooubit.com/contents/umakaselifting", "evidence": "티타늄2 (우마카세 리프팅 장비)"},
+        {"channel": "gangnamunni", "url": "https://www.gangnamunni.com/events/125239", "evidence": "우마카세리프팅_울쎄라피프라임,써마지FLX,티타늄2"},
+        {"channel": "gangnamunni", "url": "https://www.gangnamunni.com/events/150953", "evidence": "빛이 머금은 얼굴_티타늄리프팅&스킨바이브&스킨보톡스"}
+      ],
+      "verification_status": "verified"
+    }
+  ],
+
+  "treatments": [
+    {
+      "treatment_name": "환공포 리쥬란힐러",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "리쥬란 힐러",
+      "price": {
+        "text": "275,000원 (정가 540,000원, 49% 할인, VAT 포함)",
+        "low": 275000,
+        "high": 275000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/79590"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "쥬베룩&자가혈 눈밑꺼짐주사",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "쥬베룩",
+      "price": {
+        "text": "198,000원 (VAT 포함)",
+        "low": 198000,
+        "high": 198000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/83080"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "우마카세리프팅 (울쎄라피프라임+써마지FLX+티타늄2)",
+      "category": "리프팅",
+      "linked_equipment": "울쎄라피 프라임",
+      "linked_product": null,
+      "price": {
+        "text": "440,000원 (VAT 포함)",
+        "low": 440000,
+        "high": 440000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/125239"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "고정&재생 팔자주름 완성 (팔자주름필러+쥬베룩볼륨+팔자전용실)",
+      "category": "필러",
+      "linked_equipment": null,
+      "linked_product": "쥬베룩 볼륨",
+      "price": {
+        "text": "550,000원 (VAT 포함)",
+        "low": 550000,
+        "high": 550000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/97612"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "빛이 머금은 얼굴 (티타늄리프팅+스킨바이브+스킨보톡스)",
+      "category": "리프팅·스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "스킨바이브",
+      "price": {
+        "text": "440,000원 (VAT 포함)",
+        "low": 440000,
+        "high": 440000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/events/150953"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "스킨부스터 (줄기세포 테라피)",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": null,
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://wooubit.com/contents/skinbooster"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "맞춤형 색소 지우개",
+      "category": "색소",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": null,
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://wooubit.com/contents/melasmaeraser"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "맞춤형색소레이저토닝",
+      "category": "색소",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "242,000원 (36% 할인, VAT 포함)",
+        "low": 242000,
+        "high": 242000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "babitalk",
+        "url": "https://web.babitalk.com/hospitals/4529"
+      },
+      "verification_status": "verified"
+    }
+  ],
+
+  "crawl_meta": {
+    "status": "success",
+    "error_message": null,
+    "sources_used": [
+      "https://m.place.naver.com/hospital/1241080664",
+      "https://m.place.naver.com/hospital/1241080664/information",
+      "https://wooubit.com",
+      "https://wooubit.com/story",
+      "https://wooubit.com/contents/skinbooster",
+      "https://wooubit.com/contents/rejuran",
+      "https://wooubit.com/contents/juvelook",
+      "https://wooubit.com/contents/umakaselifting",
+      "https://wooubit.com/contents/melasmaeraser",
+      "https://wooubit.com/contents/brightening",
+      "https://www.instagram.com/wooubit/",
+      "https://m.blog.naver.com/wooubitclinic",
+      "https://www.youtube.com/@wooubit0",
+      "https://www.gangnamunni.com/search?q=우유빛의원",
+      "https://www.yeoshin.co.kr/hospitals/84997",
+      "https://web.babitalk.com/hospitals/4529"
+    ],
+    "crawl_date": "2026-05-26",
+    "agent_version": "skill-2026-05-26",
+    "notes": [
+      "강남언니 고객평가우수병원, 평점 9.7, 리뷰 3,301건, 이벤트 7개 — 광고채널 매우 활발",
+      "바비톡 등록(평점 4.9, 후기 1,068건, 이벤트 7개, 상담신청 7,427명) — 강남언니와 함께 양대 광고채널 활발 운영",
+      "여신티켓 미활동 — 신규 영업 기회",
+      "다국어 소통 가능 (중간체/번체/일/영) — K-뷰티 인바운드 영업 가치 높음",
+      "의료진 16명 대규모 운영 — 규모 있는 성장형 클리닉",
+      "리쥬란힐러를 '환공포 리쥬란'으로 브랜딩하여 시술 차별화 — 엠보(앰플이 피부에 고르게 퍼진 모양) 컨셉",
+      "우마카세 리프팅(울쎄라피프라임+써마지FLX+티타늄2) 패키지 시술이 대표 시그니처"
+    ],
+    "tool_calls_approx": 30
+  },
+
+  "run_meta": {
+    "model": null,
+    "turns": null,
+    "total_cost_usd": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "elapsed_seconds": null,
+    "stream_error": null
+  }
+}
