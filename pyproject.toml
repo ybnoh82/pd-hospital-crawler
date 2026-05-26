@@ -4,7 +4,11 @@ version = "0.1.0"
 description = "플랜닥스 타깃병원 크롤링 에이전트"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+
+dependencies = [
+    "claude-agent-sdk>=0.2.87",
+    "python-dotenv>=1.2.2",
+]
 
 [dependency-groups]
 dev = [

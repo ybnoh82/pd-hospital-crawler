@@ -15,5 +15,12 @@ wheels/
 # ruff
 .ruff_cache
 
+# env files (can opt-in for committing if needed)
+.env*
+!.env.sample
+
+# SDK run logs
+logs/
+
 # Claude Code local settings
 .claude/settings.local.json
