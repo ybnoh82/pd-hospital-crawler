@@ -1,0 +1,2 @@
+
+{"date":"2026-05-26","hospital":"예쁨주의쁨의원 강남본점","id":"563223381","type":"alias_miss","target":"equipment.json","detail":"리프테라2·울트라인·볼뉴머·실펌 레이저·리팟레이저 5종이 equipment.json 및 aliases.json에 미등록. 병원 홈페이지 시술예약 페이지에서 실시간 검색 상위 노출 중인 장비들로 영업 신호가 높음","fix":"equipment.json에 리프테라2(Classys Liftera2 HIFU), 울트라인(HIFU계열), 볼뉴머(HIFU계열), 실펌(SilFirm 마이크로니들RF), 리팟레이저(점·흑자 제거 레이저) 항목 추가 필요"}

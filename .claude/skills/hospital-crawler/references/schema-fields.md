@@ -9,7 +9,7 @@
 ### identifier
 - `hospital_id_external`: 입력 dict 에 별도 외부 id 가 없으면 다음 규칙으로 생성:
   - naver_place_id 가 있으면 `PD-{naver_place_id}`
-  - 없으면 `PD-DB{db_id}`
+  - 없고 입력 dict 의 `id` 가 있으면 `PD-{id}`
 - `naver_place_url` / `naver_place_id`: 입력에서 그대로 또는 발굴 결과로 채움.
 
 ### identity_verification

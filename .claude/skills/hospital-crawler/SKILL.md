@@ -1,6 +1,6 @@
 ---
 name: hospital-crawler
-description: 한 미용·피부과 병원의 공식 정보를 웹에서 수집해 스킬 내장 `data/output-schema/output_schema.json` 형태의 표준 JSON 으로 정리하는 스킬. 입력으로 `db/beauty-hospitals.db` 의 `hospitals` 한 row(dict) 또는 동등한 dict 를 받는다. 병원 정보 크롤링·수집·표준화, 의사·채널·제품·장비·시술·가격 추출, "이 병원 정보 좀 수집해줘", "병원 데이터 만들어줘", "이 병원 크롤링해서 JSON 으로", "naver place url 보고 병원 정리해줘" 같은 요청에 반드시 트리거. Claude Code 와 claude-agent-sdk 양쪽에서 동일하게 사용 가능 (self-contained).
+description: 한 미용·피부과 병원의 공식 정보를 웹에서 수집해 스킬 내장 `data/output-schema/output_schema.json` 형태의 표준 JSON 으로 정리하는 스킬. 입력은 병원 식별 정보를 담은 dict (병원명·주소·네이버 플레이스 URL 등). 병원 정보 크롤링·수집·표준화, 의사·채널·제품·장비·시술·가격 추출, "이 병원 정보 좀 수집해줘", "병원 데이터 만들어줘", "이 병원 크롤링해서 JSON 으로", "naver place url 보고 병원 정리해줘" 같은 요청에 반드시 트리거. Claude Code 와 claude-agent-sdk 양쪽에서 동일하게 사용 가능 (self-contained).
 ---
 
 # Hospital Crawler
@@ -9,18 +9,28 @@ description: 한 미용·피부과 병원의 공식 정보를 웹에서 수집�
 
 ## 입력과 출력
 
-**입력 (dict)** — `hospitals` 테이블 한 row. 키는 다음 중 일부 또는 전체:
+**입력 (dict)** — 병원 식별 정보. 호출자가 어느 저장소(DB/CSV/API) 에서 가져왔든 무관. 키 정의:
+
+| 키 | 타입 | 필수? | 설명 |
+|---|---|---|---|
+| `hospital_name` | string | ✅ | 병원 공식명 (`hospital.name.input` 으로 보존) |
+| `naver_place_url` | string | △ | `https://m.place.naver.com/hospital/{id}` 형태. 있으면 식별 정확도 최상 |
+| `address` | string | △ | 도로명 주소. `naver_place_url` 없을 때 검색 보조 |
+| `sido`, `sggu`, `emdong` | string | optional | 시도·시군구·읍면동. 광고채널 검색·동명 병원 구분 |
+| `longitude`, `latitude` | number | optional | 좌표. 네이버 플레이스 ID 검증·동명 병원 구분 |
+| `id` | int/string | optional | 호출자의 내부 ID. 없으면 무시 |
+
+`hospital_name` 은 필수, `naver_place_url` 또는 `address` 중 하나는 있어야 작업 가능. 부족하면 `crawl_meta.status = "partial"`.
+
 ```python
+# 예시
 {
-  "id": 123,
-  "hospital_name": "...의원",
-  "sido": "서울", "sggu": "강남구", "emdong": "...동",
-  "address": "...",
-  "longitude": 127.xxx, "latitude": 37.xxx,
-  "naver_place_url": "https://m.place.naver.com/hospital/..."
+  "hospital_name": "더힐피부과의원 잠실",
+  "naver_place_url": "https://m.place.naver.com/hospital/2054184311",
+  "address": "서울 송파구 올림픽로 329",
+  "sido": "서울", "sggu": "송파구"
 }
 ```
-최소 `hospital_name` + (`address` 또는 `naver_place_url`) 가 있으면 작업 가능. 부족하면 `crawl_meta.status = "partial"`로 표시.
 
 **출력** — `data/output-schema/output_schema.json` 의 7개 최상위 키를 모두 가진 단일 JSON 객체. 예시는 `data/output-schema/sample_output.json`. **매번 출력을 schema 로 검증**하고, 통과하지 못하면 호출자에게 어떤 필드가 문제인지 알린다.
 
@@ -39,22 +49,51 @@ description: 한 미용·피부과 병원의 공식 정보를 웹에서 수집�
 
 ## 도구 분기 (어느 환경에서 실행되든 동일하게 동작하게)
 
-이 스킬은 다음 도구들이 **있을 수도, 없을 수도 있다**고 가정한다. 사용 가능한 것 중 가장 좋은 조합을 골라라:
+이 스킬은 다음 도구들이 **있을 수도, 없을 수도 있다**고 가정한다. 사용 가능한 것 중 가장 좋은 조합을 골라라.
 
-| 도구 | 용도 | 우선순위 |
-|---|---|---|
-| Playwright (mcp_playwright_browser_*) | 동적 렌더링 페이지: 네이버 플레이스, 강남언니, 인스타 | **있으면 우선** |
-| WebFetch | 정적 HTML, 홈페이지, 블로그 본문 | 항상 사용 |
-| WebSearch | 채널 발굴(URL 모를 때) — "{병원명} {지점명} 인스타그램" | 항상 사용 |
-| Bash | 스크립트 실행, sqlite3 조회, jq 등 | 가능하면 사용 |
-| Read | data/ 파일 로딩 | 항상 사용 |
+### 세 가지 웹 콘텐츠 도구의 특성
+
+| | curl (Bash) | WebFetch | Playwright |
+|---|---|---|---|
+| **속도/비용** | 가장 빠름, 가장 저렴 | 중간 (AI 처리 포함) | 가장 느림, 가장 비쌈 |
+| **JS 렌더링** | ❌ 불가 | ❌ 불가 | ✅ 완전 지원 |
+| **`<head>` 메타태그** | ✅ raw HTML 그대로 | ❌ markdown 변환 시 제거됨 | ✅ `browser_evaluate` 로 추출 |
+| **상호작용 (클릭/스크롤)** | ❌ | ❌ | ✅ |
+| **출력 형태** | raw HTML (직접 파싱) | markdown (AI 요약) | accessibility snapshot / JS 결과 |
+| **차단 우회** | User-Agent 조작 가능 | 일부 사이트 차단 | 실제 브라우저로 우회 |
+| **최적 용도** | 메타태그 추출, 간단한 정적 페이지 | 텍스트 중심 정적 페이지의 정보 추출 | SPA, 동적 렌더링, 로그인 벽 뒤 콘텐츠 |
+
+### 도구 선택 원칙
+
+**가장 가벼운 도구로 충분하면 그걸 쓴다.** Playwright 가 만능이지만 느리고 비싸다. 채널별 최적 도구는 `references/channels.md` 의 각 섹션에 정의되어 있다. 요약:
+
+| 채널 | 1순위 | 2순위 (폴백) | 사유 |
+|---|---|---|---|
+| 네이버 플레이스 | Playwright | — | JS 렌더링 필수, 탭 전환 필요 |
+| 홈페이지 | WebFetch | Playwright | 대부분 정적. SPA·이미지 중심이면 Playwright |
+| 인스타그램 | curl | Playwright evaluate | `<head>` og:description 에 팔로워·게시물 수 있음. WebFetch 는 메타태그 제거돼서 ❌ |
+| 네이버 블로그 | Playwright | curl | WebFetch 차단됨. Playwright mobile 버전 사용 |
+| 카카오 채널 | curl / WebFetch | — | 간단한 정적 페이지 |
+| 유튜브 | Playwright | curl | 구독자·동영상 수가 JS 렌더링 후 노출 |
+| 강남언니 | Playwright | — | SPA + JS 리다이렉트. 검색은 WebSearch, 상세만 Playwright |
+| 바비톡 | Playwright | — | SPA. site: 검색도 안 먹힘 → Playwright 직접 검색 또는 WebSearch 우회 |
+| 여신티켓 | WebFetch | Playwright | SSR 일부 포함 |
+| 성예사 | WebFetch | — | SSR, 정적 |
+
+### 기타 도구
+
+| 도구 | 용도 |
+|---|---|
+| WebSearch | 채널 발굴 (URL 모를 때). 웹 콘텐츠 자체를 가져오는 게 아니라 URL 을 찾는 도구 |
+| Bash | curl 실행 (인스타 메타태그, 이미지 다운로드), 스크립트 실행 (validate_output.py, match_reference.py, jq) |
+| Read | data/ 참조 파일 로딩 + **이미지 인식** (멀티모달). 이미지 기반 이벤트 페이지의 시술명·가격 추출에 활용 |
 
 도구 가용성을 모르겠으면 가벼운 호출로 한 번 시도해보고 실패 시 폴백한다. **"이 도구가 없어서 못 합니다" 라고 일찍 포기하지 말 것** — 가용한 도구로 best-effort 채우고 부족한 필드는 `null` + `verification_status: "unverified"`.
 
 ## 작업 워크플로
 
 ### 1단계 — 준비
-- 입력 dict 를 받아 `hospital.identifier.hospital_id_external` 후보를 정한다. 기본 규칙: `PD-{naver_place_id}` 가 있으면 그것, 없으면 `PD-{db_id}`.
+- 입력 dict 를 받아 `hospital.identifier.hospital_id_external` 후보를 정한다. 규칙: `naver_place_id` 가 있으면 `PD-{naver_place_id}`, 없고 입력에 `id` 가 있으면 `PD-{id}`, 둘 다 없으면 발견 후 결정.
 - 빈 출력 객체를 `assets/output_skeleton.json` 으로부터 시작한다.
 
 ### 2단계 — 채널 발굴 (어떤 채널이 존재하는지부터 확인)
@@ -68,7 +107,7 @@ description: 한 미용·피부과 병원의 공식 정보를 웹에서 수집�
 ### 3단계 — 채널별 정보 추출
 존재가 확인된 채널 각각에 대해 다음을 추출. 상세 가이드는 `references/channels.md`:
 - 네이버 플레이스: 이름·주소·전화·운영시간·평점·리뷰수·소속 의사·기본 시술 키워드
-- 홈페이지: 의사 상세·장비·제품·시술 가격표·이벤트·언어 옵션·지점 정보
+- 홈페이지: **시술소개(product) 페이지를 우선 크롤링** (접미사 없는 정확한 장비·제품명 사용 → 매칭 성공률 높음) → 의사 상세·장비·제품·이벤트(이미지 기반이면 이미지 다운로드 → Read 로 인식)·가격표·언어 옵션·지점 정보
 - SNS 4종 (인스타·블로그·카카오·유튜브): 운영 여부 + 활성도(팔로워·포스트수·최근 게시일·구독자수), 본문에서 제품·장비·시술 언급
 - 광고채널 4종: 등록 여부·평점·이벤트 카드·가격·시술명·후기 수
 
@@ -93,6 +132,38 @@ python .claude/skills/hospital-crawler/scripts/validate_output.py <output.json>
 - `crawl_meta.notes`: 영업 인사이트 (예: "잠실점 강남언니 미등록, 형제 지점은 등록", "5개 언어 운영 — K-뷰티 인바운드 가치 높음")
 - `run_meta` 는 호출자(runner)가 SDK 응답에서 주입할 수 있도록 비워둬도 됨. 모르면 `null` 들로 채움.
 
+### 7단계 — 회고 로그 (retro)
+크롤링 중 겪은 문제·우회·누락을 `retro/issues.jsonl` 에 **append** 한다. 크롤링 결과(JSON)와 별개로, 스킬 자체를 개선하기 위한 기록이다.
+
+**비용은 거의 0** — JSON 저장 직후 짧은 JSONL 몇 줄 쓰는 것뿐. 크롤링 워크플로를 늘리지 않는다.
+
+**기록할 것**: 크롤링 도중 발생한 이슈 중 **스킬 파일을 고치면 다음번에 안 생길 것들**만. 단순한 네트워크 에러나 일회성 문제는 기록하지 않는다.
+
+**JSONL 포맷** (한 줄에 하나의 이슈):
+```jsonl
+{"date":"2026-05-26","hospital":"우유빛의원","id":"1241080664","type":"search_miss","target":"channels.md","detail":"바비톡 site: 검색 실패. SPA 구조로 인덱싱 안 됨","fix":"바비톡 검색 전략에 Playwright 직접 검색 병행 추가"}
+```
+
+| 필드 | 설명 |
+|---|---|
+| `date` | 크롤링 날짜 |
+| `hospital` | 병원명 |
+| `id` | naver_place_id 또는 hospital_id |
+| `type` | `search_miss` · `alias_miss` · `tool_fail` · `data_gap` · `workflow_gap` |
+| `target` | 수정 대상 파일 (`channels.md`, `aliases.json`, `equipment.json`, `products.json`, `SKILL.md`, `matching.md`, `schema-fields.md`) |
+| `detail` | 무슨 일이 있었는지 |
+| `fix` | 어떻게 고치면 되는지 (구체적일수록 좋음) |
+
+**이슈가 0건이면 파일에 아무것도 쓰지 않는다.** 문제가 없었다는 건 스킬이 잘 동작한 것이므로.
+
+#### retro 활용: 스킬 개선 배치
+
+`retro/issues.jsonl` 이 5건 이상 쌓이면, 별도 대화에서 다음과 같이 요청:
+```
+retro/issues.jsonl 을 읽고 hospital-crawler 스킬 파일들을 개선해줘
+```
+에이전트는 이슈를 target 별로 그룹핑한 뒤, 각 파일에 필요한 수정을 제안·적용한다. 상세 프로세스는 `references/retro.md` 참조.
+
 ## 핵심 원칙 (꼭 지킬 것)
 
 **1. 추측 금지, 정확 복사 원칙.** `matched_name_kr` 은 reference 의 표준명을 **글자 그대로** 복사. 비슷한 이름을 fuzzy 추정하지 않는다. 비슷한 게 없으면 `null` + `raw_name` 만 남긴다. 이 원칙을 어기면 후처리 시스템에서 잘못 매칭된 데이터로 영업 의사결정이 오염된다.
@@ -113,7 +184,7 @@ python .claude/skills/hospital-crawler/scripts/validate_output.py <output.json>
 from claude_agent_sdk import query, ClaudeAgentOptions
 
 options = ClaudeAgentOptions(
-    cwd="/path/to/pd-hospital-crawler",  # .claude/skills/hospital-crawler/ 가 보이는 위치
+    cwd="/path/to/project",  # .claude/skills/hospital-crawler/ 가 보이는 위치
     setting_sources=["project"],          # .claude/skills/hospital-crawler 자동 로드
     allowed_tools=["WebFetch", "WebSearch", "Read", "Bash",
                    "mcp__playwright__browser_navigate",
@@ -142,3 +213,5 @@ async for msg in query(prompt=prompt, options=options):
 - `scripts/validate_output.py` — 출력 JSON 을 스키마로 검증
 - `scripts/match_reference.py` — 표준명 매칭 헬퍼 (선택)
 - `assets/output_skeleton.json` — 빈 출력 템플릿
+- `references/retro.md` — 회고 로그 기반 스킬 개선 프로세스
+- `retro/issues.jsonl` — 크롤링 회고 로그 (자동 누적)
