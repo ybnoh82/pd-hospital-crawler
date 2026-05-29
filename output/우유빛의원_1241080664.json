@@ -1,0 +1,660 @@
+{
+  "hospital": {
+    "identifier": {
+      "hospital_id_external": "PD-1241080664",
+      "naver_place_url": "https://m.place.naver.com/hospital/1241080664",
+      "naver_place_id": "1241080664"
+    },
+    "identity_verification": {
+      "status": "match",
+      "notes": "입력 naver_place_id 1241080664 및 주소(강남구 봉은사로 119 성옥빌딩 1층) WebSearch 교차 확인"
+    },
+    "name": {
+      "official": "우유빛의원",
+      "input": "우유빛의원"
+    },
+    "address": {
+      "sido": "서울",
+      "sigungu": "강남구",
+      "eupmyeondong": "논현동",
+      "road": "서울특별시 강남구 봉은사로 119, 성옥빌딩 1층",
+      "detail": "성옥빌딩 1층",
+      "latitude": 37.5054214,
+      "longitude": 127.026705
+    },
+    "contact": {
+      "phone": "02-542-9993",
+      "email": null,
+      "fax": null
+    },
+    "business": {
+      "specialty": "피부과",
+      "business_no": null,
+      "opened_at": null
+    },
+    "operations": {
+      "business_hours": "월~금 10:00~21:00 / 토 10:00~17:00 / 일·공휴일 휴진",
+      "parking": "1층 전용 주차 / 전용 주차장 만차 시 지하주차 이용",
+      "accessibility": null,
+      "facilities": "상담실, 안내데스크, 피부진단실, 대기실/로비, 시술실, 피부관리실"
+    },
+    "branches": {
+      "type": "single",
+      "network_group": null,
+      "this_branch_name": null,
+      "sibling_branches": null
+    },
+    "languages": {
+      "supported": [
+        "ko"
+      ],
+      "detection_evidence": [
+        {
+          "method": "html_lang",
+          "value": "ko"
+        }
+      ]
+    }
+  },
+  "doctors": [
+    {
+      "name": "우민지",
+      "role": "대표원장",
+      "representative": true,
+      "specialty": "피부 미용",
+      "is_specialist": 0,
+      "introduction": "연세대학교 의과대학 졸업. 에르네의원, 톡스앤필, 쁨클리닉, 아비쥬의원, 산소의원 진료원장 역임.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "연세대학교 의과대학 졸업",
+      "career": "전 에르네의원 진료원장, 전 톡스앤필 진료원장, 전 쁨클리닉 진료원장, 전 아비쥬의원 진료원장, 전 산소의원 진료원장",
+      "society": "대한 피부미용학회, 대한 미용레이저학회, 대한 미용웰빙학회, 대한 비만체형학회 회원",
+      "awards": null,
+      "consultation_areas": [
+        "스킨부스터",
+        "리프팅",
+        "색소"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "name": "배기환",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "피부과 레이저 시술",
+      "is_specialist": 0,
+      "introduction": "서울대학교·차의학전문대학원 석사. 피부과 및 레이저 시술 전문.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "서울대학교, 차의학전문대학원 석사",
+      "career": null,
+      "society": "대한 피부미용학회, 대한 미용성형레이저학회, 대한 레이저피부모발학회 회원",
+      "awards": null,
+      "consultation_areas": [
+        "레이저 시술",
+        "피부과"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "name": "이수상",
+      "role": "진료원장",
+      "representative": false,
+      "specialty": "성형외과 전문의",
+      "is_specialist": 1,
+      "introduction": "연세대학교 의과대학 졸업, 의학박사. 성형외과 전문의.",
+      "image_url": null,
+      "years_at_clinic": null,
+      "license_school": "연세대학교 의과대학, 의학박사",
+      "career": null,
+      "society": "대한 성형외과학회, 국제성형외과학회, 대한 미용성형외과학회 회원",
+      "awards": null,
+      "consultation_areas": [
+        "성형외과"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "channels": [
+    {
+      "channel_type": "naver_place",
+      "category": "own",
+      "url": "https://m.place.naver.com/hospital/1241080664",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "1241080664",
+        "registered_at": null
+      },
+      "raw_notes": "Playwright 브라우저 잠김으로 상세 데이터(리뷰수·평점) 미추출. 영업시간·전화·주소는 WebSearch 교차 확인."
+    },
+    {
+      "channel_type": "homepage",
+      "category": "own",
+      "url": "https://wooubit.com/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": null,
+        "registered_at": null
+      },
+      "raw_notes": "자체 제품 DermaExo 라인(오트 바디로션, 트라넥 앰플, 줄렌 앰플, 피토 크림) 보유. 주요 시술: 스킨부스터, 환공포 리쥬란, 눈밑꺼짐 CELL주사, 팔자주름 리무버, 맞춤형 색소 지우개, 우마카세 리프팅. 장비: 울쎄라2프라임, 써마지FLX, 티타늄2."
+    },
+    {
+      "channel_type": "instagram",
+      "category": "sns",
+      "url": "https://www.instagram.com/wooubit/",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": 789,
+        "post_count": 111,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "wooubit",
+        "registered_at": null
+      },
+      "raw_notes": "789 팔로워, 111 게시물 (2026-05-26 수집 기준)"
+    },
+    {
+      "channel_type": "blog_naver",
+      "category": "sns",
+      "url": "https://blog.naver.com/wooubit",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": "2026-05-26",
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "wooubit",
+        "registered_at": null
+      },
+      "raw_notes": "블로그명: 우유빛의원, 안티에이징의 시작. 최근 게시: 2026-05-26. RSS 피드 50건+ 확인. 가격 정보 포스팅 존재 확인."
+    },
+    {
+      "channel_type": "kakao_channel",
+      "category": "sns",
+      "url": "https://pf.kakao.com/_xoapWG",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "_xoapWG",
+        "registered_at": null
+      },
+      "raw_notes": null
+    },
+    {
+      "channel_type": "youtube",
+      "category": "sns",
+      "url": "https://www.youtube.com/@wooubit0",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": null,
+        "id_in_platform": "wooubit0",
+        "registered_at": null
+      },
+      "raw_notes": null
+    },
+    {
+      "channel_type": "gangnamunni",
+      "category": "advertising",
+      "url": "https://www.gangnamunni.com/doctors/4148",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": 9.8,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": null,
+        "ad_active": 1,
+        "id_in_platform": "4148",
+        "registered_at": null
+      },
+      "raw_notes": "강남언니 등록 확인. 우민지(doctors/4148), 남우연(doctors/6348), 한동엽(doctors/8005) 등 여러 원장 등록. 213 리뷰, 평점 9.7~9.9, 이벤트 가격 48~54만원 확인."
+    },
+    {
+      "channel_type": "babitalk",
+      "category": "advertising",
+      "url": "https://web.babitalk.com/events/59506",
+      "verification_status": "verified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 1,
+        "ad_active": 1,
+        "id_in_platform": null,
+        "registered_at": null
+      },
+      "raw_notes": "바비톡 이벤트 등록 확인: 환공포리쥬란힐러 (https://web.babitalk.com/events/59506)"
+    },
+    {
+      "channel_type": "yeoshin",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null
+      },
+      "raw_notes": "여신티켓 검색 결과 없음 — 미등록 추정"
+    },
+    {
+      "channel_type": "sungyesa",
+      "category": "advertising",
+      "url": null,
+      "verification_status": "unverified",
+      "metadata": {
+        "rating": null,
+        "review_visitor_count": null,
+        "review_blog_count": null,
+        "follower_count": null,
+        "post_count": null,
+        "last_post_at": null,
+        "event_count": 0,
+        "ad_active": 0,
+        "id_in_platform": null,
+        "registered_at": null
+      },
+      "raw_notes": "성예사 검색 결과 없음 — 미등록 추정"
+    }
+  ],
+  "products": [
+    {
+      "raw_name": "환공포 리쥬란 (리쥬란힐러)",
+      "matched_name_kr": "리쥬란 힐러",
+      "matched_name_en": "Rejuran Healer",
+      "category": "스킨부스터",
+      "mention_count": 3,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://wooubit.com/",
+          "evidence": "환공포 리쥬란 시술 메뉴 확인"
+        },
+        {
+          "channel": "babitalk",
+          "url": "https://web.babitalk.com/events/59506",
+          "evidence": "환공포리쥬란힐러 이벤트 등록"
+        },
+        {
+          "channel": "blog_naver",
+          "url": "https://blog.naver.com/wooubit",
+          "evidence": "RSS 게시물 '스킨부스터 종류별 특징' 등 관련 포스팅"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "DermaExo Oat Body Lotion",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "자체 제품",
+      "mention_count": 1,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://wooubit.com/",
+          "evidence": "DermaExo 자체 브랜드 제품 라인업 확인"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "DermaExo Tranex Ampoule",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "자체 제품",
+      "mention_count": 1,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://wooubit.com/",
+          "evidence": "DermaExo 자체 브랜드 제품 라인업 확인"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "DermaExo Jurene Ampoule",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "자체 제품",
+      "mention_count": 1,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://wooubit.com/",
+          "evidence": "DermaExo 자체 브랜드 제품 라인업 확인"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "DermaExo Phyto Cream",
+      "matched_name_kr": null,
+      "matched_name_en": null,
+      "category": "자체 제품",
+      "mention_count": 1,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://wooubit.com/",
+          "evidence": "DermaExo 자체 브랜드 제품 라인업 확인"
+        }
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "equipment": [
+    {
+      "raw_name": "울쎄라2프라임",
+      "matched_name_kr": "울쎄라피 프라임",
+      "matched_name_en": "Ultherapy Prime",
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://wooubit.com/",
+          "evidence": "울쎄라2프라임 장비 보유 명시"
+        },
+        {
+          "channel": "blog_naver",
+          "url": "https://blog.naver.com/wooubit",
+          "evidence": "우마카세 리프팅 관련 포스팅"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "써마지FLX",
+      "matched_name_kr": "써마지 FLX",
+      "matched_name_en": "Thermage FLX",
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://wooubit.com/",
+          "evidence": "써마지FLX 장비 보유 명시"
+        },
+        {
+          "channel": "blog_naver",
+          "url": "https://blog.naver.com/wooubit",
+          "evidence": "우마카세 리프팅 관련 포스팅"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "raw_name": "티타늄2",
+      "matched_name_kr": "티타늄",
+      "matched_name_en": "Titanium",
+      "category": "리프팅",
+      "mention_count": 2,
+      "sources": [
+        {
+          "channel": "homepage",
+          "url": "https://wooubit.com/",
+          "evidence": "티타늄2 장비 보유 명시"
+        },
+        {
+          "channel": "blog_naver",
+          "url": "https://blog.naver.com/wooubit",
+          "evidence": "우마카세 리프팅 관련 포스팅"
+        }
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "treatments": [
+    {
+      "treatment_name": "스킨부스터 줄기세포 테라피",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://wooubit.com/"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "환공포 리쥬란",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": "리쥬란 힐러",
+      "price": {
+        "text": "48~54만원 (강남언니 이벤트 기준)",
+        "low": 480000,
+        "high": 540000,
+        "unit": "회",
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": 1,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "gangnamunni",
+        "url": "https://www.gangnamunni.com/doctors/4148"
+      },
+      "verification_status": "inferred"
+    },
+    {
+      "treatment_name": "눈밑꺼짐 CELL 주사",
+      "category": "스킨부스터",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://wooubit.com/"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "팔자주름 리무버",
+      "category": "필러",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://wooubit.com/"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "맞춤형 색소 지우개",
+      "category": "색소",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://wooubit.com/"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "우마카세 리프팅",
+      "category": "리프팅",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://wooubit.com/"
+      },
+      "verification_status": "verified"
+    },
+    {
+      "treatment_name": "빛이 머금은 얼굴 (브라이트닝)",
+      "category": "브라이트닝",
+      "linked_equipment": null,
+      "linked_product": null,
+      "price": {
+        "text": "상담 후 결정",
+        "low": null,
+        "high": null,
+        "unit": null,
+        "currency": "KRW"
+      },
+      "package": {
+        "sessions": null,
+        "duration_months": null,
+        "event_period": null
+      },
+      "source": {
+        "channel": "homepage",
+        "url": "https://wooubit.com/"
+      },
+      "verification_status": "verified"
+    }
+  ],
+  "crawl_meta": {
+    "status": "partial",
+    "error_message": "Playwright 브라우저 잠김으로 네이버 플레이스 상세(리뷰수·평점) 미수집",
+    "sources_used": [
+      "https://m.place.naver.com/hospital/1241080664",
+      "https://wooubit.com/",
+      "https://wooubit.com/story",
+      "https://www.instagram.com/wooubit/",
+      "https://pf.kakao.com/_xoapWG",
+      "https://blog.naver.com/wooubit",
+      "https://rss.blog.naver.com/wooubit.xml",
+      "https://www.youtube.com/@wooubit0",
+      "https://www.gangnamunni.com/doctors/4148",
+      "https://web.babitalk.com/events/59506",
+      "https://www.modoodoc.com/hospital/80704/%EC%9A%B0%EC%9C%A0%EB%B9%9B%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%85%BC%ED%98%84%EB%8F%99"
+    ],
+    "crawl_date": "2026-05-26",
+    "agent_version": "skill-2026-05-26",
+    "notes": [
+      "강남언니·바비톡 모두 등록, 213개 강남언니 리뷰 확인 — 플랫폼 영업 가치 높음",
+      "DermaExo 자체 브랜드 제품 라인 운영 — 차별화된 스킨케어 제품 판매",
+      "울쎄라피 프라임·써마지 FLX·티타늄 3종 프리미엄 리프팅 장비 보유",
+      "의료진 14명+ 대규모 클리닉 (대표원장 포함 다수 원장)",
+      "신논현역 3번 출구 120m 초역세권 위치"
+    ],
+    "tool_calls_approx": 20
+  },
+  "run_meta": {
+    "model": "sonnet",
+    "turns": 44,
+    "total_cost_usd": 1.4847362500000003,
+    "input_tokens": 9275,
+    "output_tokens": 24901,
+    "cache_read_tokens": 111169,
+    "cache_write_tokens": null,
+    "elapsed_seconds": 418,
+    "stream_error": null
+  }
+}

@@ -134,9 +134,10 @@ def output_filename(hospital: dict) -> str:
 
 
 def build_prompt(hospital: dict) -> str:
+    fname = output_filename(hospital)
     return (
         "다음 병원의 정보를 hospital-crawler 스킬에 따라 수집하고 "
-        "output_schema 형태의 JSON으로 반환해줘.\n\n"
+        f"output_schema 형태의 JSON을 Write 도구로 output/{fname} 에 저장해줘.\n\n"
         f"{json.dumps(hospital, ensure_ascii=False, indent=2)}"
     )
 
@@ -237,13 +238,13 @@ async def crawl_hospital(hospital: dict) -> dict | None:
         log.error("에러: %s", result_msg.result)
         return None
 
-    output = extract_json_from_result(result_msg.result or "")
-    if not output:
-        out_path = OUTPUT_DIR / output_filename(hospital)
-        if out_path.exists():
-            log.info("에이전트가 직접 저장한 파일 사용: %s", out_path.name)
-            output = json.loads(out_path.read_text(encoding="utf-8"))
-        else:
+    out_path = OUTPUT_DIR / output_filename(hospital)
+    if out_path.exists():
+        log.info("에이전트가 저장한 파일 사용: %s", out_path.name)
+        output = json.loads(out_path.read_text(encoding="utf-8"))
+    else:
+        output = extract_json_from_result(result_msg.result or "")
+        if not output:
             log.error("JSON 추출 실패")
             return None
 

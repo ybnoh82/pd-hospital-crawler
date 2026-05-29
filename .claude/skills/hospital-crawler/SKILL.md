@@ -7,6 +7,16 @@ description: 한 미용·피부과 병원의 공식 정보를 웹에서 수집�
 
 미용·피부과 한 병원(=한 지점)에 대해 공개된 웹 정보를 수집해 표준 스키마 JSON을 만든다. 이 스킬의 산출물은 후속 시스템(영업 CRM·분석·UI)이 그대로 `UPSERT`할 수 있는 정규화된 데이터다.
 
+## 운영 제약
+
+| 지표 | 목표 | 초과 시 |
+|---|---|---|
+| **시간** | 7분 이내 | 남은 채널 best-effort 로 마무리 |
+| **비용** | $1.00 이내 (Sonnet 기준) | 추가 Playwright 호출 자제 |
+| **턴** | 20~25턴 | 도구 병렬 호출로 턴 절약 |
+
+**비용의 핵심 = (context 크기) × (턴 수)**. 턴마다 전체 context 를 다시 읽으므로 턴을 줄이는 것이 가장 효과적이다. 아래 효율 규칙을 반드시 따를 것:
+
 ## 입력과 출력
 
 **입력 (dict)** — 병원 식별 정보. 호출자가 어느 저장소(DB/CSV/API) 에서 가져왔든 무관. 키 정의:
@@ -39,76 +49,81 @@ description: 한 미용·피부과 병원의 공식 정보를 웹에서 수집�
 이 스킬은 **self-contained** 다 — `data/` 폴더가 모든 참조 데이터를 포함한다.
 
 스킬 디렉토리 기준 상대 경로:
-- `data/output-schema/output_schema.json` — 출력 스키마 (검증용)
-- `data/output-schema/sample_output.json` — 모범 예시
-- `data/products.json` — 제품 표준명 (`product_kr`)
-- `data/equipment.json` — 장비 표준명 (`name_kr`)
+- `assets/output_skeleton.json` — **빈 출력 템플릿 (1단계에서 반드시 Read)**
+- `data/output-schema/sample_output.json` — **모범 예시 (1단계에서 반드시 Read)**
+- `data/products.json` — 제품 표준명. 매칭에는 `product_kr` 필드만 사용
+- `data/equipment.json` — 장비 표준명. 매칭에는 `name_kr` 필드만 사용
 - `data/aliases.json` — 표준명 별칭 (`canonical_name` + `aliases`)
+- `data/output-schema/output_schema.json` — 출력 스키마. **Read 불필요** — `validate_output.py` 가 자동 참조
+- `references/channels.md` — 채널별 상세 가이드. **Read 불필요** — 위 도구 분기표와 워크플로에 요약됨. 막힐 때만 참조
 
 스킬을 다른 프로젝트로 옮길 땐 `.claude/skills/hospital-crawler/` 디렉토리만 통째로 복사하면 됨.
 
-## 도구 분기 (어느 환경에서 실행되든 동일하게 동작하게)
+## 효율 규칙 (비용·시간 목표 달성을 위해 반드시 준수)
 
-이 스킬은 다음 도구들이 **있을 수도, 없을 수도 있다**고 가정한다. 사용 가능한 것 중 가장 좋은 조합을 골라라.
+### 도구 병렬 호출
+- **한 턴에 독립적인 도구 호출을 최대한 묶어라.** 참조 파일 Read 3개를 3턴에 걸쳐 하지 말고 1턴에 병렬 호출.
+- SNS 4종(인스타·블로그·카카오·유튜브) curl 을 한 턴에 병렬 실행.
+- 광고채널 4종 WebSearch 도 한 턴에 병렬 실행.
 
-### 세 가지 웹 콘텐츠 도구의 특성
+### Playwright 사용 최소화
+- **Playwright 는 네이버 플레이스 + 강남언니 + 바비톡만 사용.** 나머지는 WebFetch/curl 필수.
+- **`browser_click` 사용 금지** — 셀렉터 에러로 턴 낭비. 대신 `browser_evaluate` 로 DOM 데이터를 일괄 추출.
+- **`browser_snapshot` 은 페이지 구조 파악이 꼭 필요할 때만.** 데이터 추출에는 `browser_evaluate` 직행.
+- 네이버 플레이스에서 `browser_navigate` → `browser_evaluate` (JS 로 이름·주소·전화·리뷰수·영업시간·외부링크 일괄 추출) → 끝. 탭 전환·클릭·snapshot 불필요.
+- 홈페이지는 **WebFetch 우선**. SPA 가 아닌 이상 Playwright 쓰지 않는다.
 
-| | curl (Bash) | WebFetch | Playwright |
-|---|---|---|---|
-| **속도/비용** | 가장 빠름, 가장 저렴 | 중간 (AI 처리 포함) | 가장 느림, 가장 비쌈 |
-| **JS 렌더링** | ❌ 불가 | ❌ 불가 | ✅ 완전 지원 |
-| **`<head>` 메타태그** | ✅ raw HTML 그대로 | ❌ markdown 변환 시 제거됨 | ✅ `browser_evaluate` 로 추출 |
-| **상호작용 (클릭/스크롤)** | ❌ | ❌ | ✅ |
-| **출력 형태** | raw HTML (직접 파싱) | markdown (AI 요약) | accessibility snapshot / JS 결과 |
-| **차단 우회** | User-Agent 조작 가능 | 일부 사이트 차단 | 실제 브라우저로 우회 |
-| **최적 용도** | 메타태그 추출, 간단한 정적 페이지 | 텍스트 중심 정적 페이지의 정보 추출 | SPA, 동적 렌더링, 로그인 벽 뒤 콘텐츠 |
+### 불필요한 text 출력 자제
+- 중간 진행 상황 보고("이제 홈페이지를 크롤링합니다" 등) 를 최소화. 도구 호출에 집중.
+- 최종 결과만 text 로 출력.
 
-### 도구 선택 원칙
-
-**가장 가벼운 도구로 충분하면 그걸 쓴다.** Playwright 가 만능이지만 느리고 비싸다. 채널별 최적 도구는 `references/channels.md` 의 각 섹션에 정의되어 있다. 요약:
+## 도구 분기
 
 | 채널 | 1순위 | 2순위 (폴백) | 사유 |
 |---|---|---|---|
-| 네이버 플레이스 | Playwright | — | JS 렌더링 필수, 탭 전환 필요 |
+| 네이버 플레이스 | Playwright evaluate | — | JS 렌더링 필수. navigate → evaluate 로 일괄 추출 |
 | 홈페이지 | WebFetch | Playwright | 대부분 정적. SPA·이미지 중심이면 Playwright |
-| 인스타그램 | curl | Playwright evaluate | `<head>` og:description 에 팔로워·게시물 수 있음. WebFetch 는 메타태그 제거돼서 ❌ |
-| 네이버 블로그 | Playwright | curl | WebFetch 차단됨. Playwright mobile 버전 사용 |
+| 인스타그램 | curl | — | `<head>` og:description 에 팔로워·게시물 수 있음 |
+| 네이버 블로그 | curl (RSS) | Playwright | RSS 로 최근 게시일·제목 추출. WebFetch 차단됨 |
 | 카카오 채널 | curl / WebFetch | — | 간단한 정적 페이지 |
-| 유튜브 | Playwright | curl | 구독자·동영상 수가 JS 렌더링 후 노출 |
-| 강남언니 | Playwright | — | SPA + JS 리다이렉트. 검색은 WebSearch, 상세만 Playwright |
-| 바비톡 | Playwright | — | SPA. site: 검색도 안 먹힘 → Playwright 직접 검색 또는 WebSearch 우회 |
+| 유튜브 | curl | Playwright | og:description 으로 기본 정보 추출 시도 |
+| 강남언니 | Playwright | — | SPA. WebSearch 로 URL 발견 → evaluate 로 추출 |
+| 바비톡 | Playwright | — | SPA. WebSearch 우회 |
 | 여신티켓 | WebFetch | Playwright | SSR 일부 포함 |
-| 성예사 | WebFetch | — | SSR, 정적 |
-
-### 기타 도구
-
-| 도구 | 용도 |
-|---|---|
-| WebSearch | 채널 발굴 (URL 모를 때). 웹 콘텐츠 자체를 가져오는 게 아니라 URL 을 찾는 도구 |
-| Bash | curl 실행 (인스타 메타태그, 이미지 다운로드), 스크립트 실행 (validate_output.py, match_reference.py, jq) |
-| Read | data/ 참조 파일 로딩 + **이미지 인식** (멀티모달). 이미지 기반 이벤트 페이지의 시술명·가격 추출에 활용 |
+| 성예사 | curl / WebFetch | — | SSR, 정적 |
 
 도구 가용성을 모르겠으면 가벼운 호출로 한 번 시도해보고 실패 시 폴백한다. **"이 도구가 없어서 못 합니다" 라고 일찍 포기하지 말 것** — 가용한 도구로 best-effort 채우고 부족한 필드는 `null` + `verification_status: "unverified"`.
 
 ## 작업 워크플로
 
-### 1단계 — 준비
+### 1단계 — 준비 (1턴에 완료)
 - 입력 dict 를 받아 `hospital.identifier.hospital_id_external` 후보를 정한다. 규칙: `naver_place_id` 가 있으면 `PD-{naver_place_id}`, 없고 입력에 `id` 가 있으면 `PD-{id}`, 둘 다 없으면 발견 후 결정.
-- 빈 출력 객체를 `assets/output_skeleton.json` 으로부터 시작한다.
+- **다음 4개 파일을 한 턴에 병렬 Read**:
+  1. `assets/output_skeleton.json` — 빈 출력 템플릿 (이 구조에 값을 채워 넣는다)
+  2. `data/output-schema/sample_output.json` — 모범 예시 (필드명·구조 참고)
+  3. `data/products.json` — 제품 표준명 (`product_kr` 필드만 매칭에 사용)
+  4. `data/equipment.json` — 장비 표준명 (`name_kr` 필드만 매칭에 사용)
+- `data/aliases.json` 도 함께 Read (5개 병렬 가능하면 같이, 아니면 다음 턴에).
+- `references/channels.md`, `references/matching.md` 는 이미 SKILL.md 에 요약되어 있으므로 **Read 하지 않는다**. 필요할 때만 참조.
 
-### 2단계 — 채널 발굴 (어떤 채널이 존재하는지부터 확인)
-채널 종류와 발굴 방법은 `references/channels.md` 참조. 핵심만 요약:
-1. `naver_place_url` 이 입력에 있으면 거기서 시작 → 공식 홈페이지·블로그·인스타·카카오 링크가 보통 노출됨
-2. 없으면 WebSearch 로 `"{hospital_name} {sggu}" 공식홈페이지` 검색
-3. **own 2종** (네이버플레이스·홈페이지) — 보통 둘 다 존재
-4. **SNS 4종** (인스타·네이버블로그·카카오채널·유튜브) — 모두 운영 여부 확인. 미운영도 `verification_status:"unverified"` + 빈 metadata 로 명시적 기록. 디지털 영업 활성도 신호.
-5. **광고채널 4종** (강남언니·바비톡·여신티켓·성예사) — 모두 등록 여부 확인. 미등록도 `event_count:0, ad_active:0, verification_status:"unverified"` 로 명시적으로 기록.
+### 2단계 — 네이버 플레이스 + 채널 발굴 (2~3턴)
+1. `naver_place_url` 이 입력에 있으면 Playwright `browser_navigate` → `browser_evaluate` 로 **한 번에** 이름·주소·전화·리뷰수·영업시간·외부링크(홈페이지·블로그·인스타·카카오) 일괄 추출. snapshot·click 불필요.
+2. 없으면 WebSearch 로 `"{hospital_name} {sggu}" 네이버 지도` 검색.
+3. **own 2종** (네이버플레이스·홈페이지) — 보통 둘 다 존재.
+4. **SNS 4종** (인스타·네이버블로그·카카오채널·유튜브) — 모두 운영 여부 확인. 미운영도 `verification_status:"unverified"` + 빈 metadata 로 명시적 기록.
+5. **광고채널 4종** (강남언니·바비톡·여신티켓·성예사) — 모두 등록 여부 확인. 미등록도 명시적 기록.
 
-### 3단계 — 채널별 정보 추출
-존재가 확인된 채널 각각에 대해 다음을 추출. 상세 가이드는 `references/channels.md`:
-- 네이버 플레이스: 이름·주소·전화·운영시간·평점·리뷰수·소속 의사·기본 시술 키워드
-- 홈페이지: **시술소개(product) 페이지를 우선 크롤링** (접미사 없는 정확한 장비·제품명 사용 → 매칭 성공률 높음) → 의사 상세·장비·제품·이벤트(이미지 기반이면 이미지 다운로드 → Read 로 인식)·가격표·언어 옵션·지점 정보
-- SNS 4종 (인스타·블로그·카카오·유튜브): 운영 여부 + 활성도(팔로워·포스트수·최근 게시일·구독자수), 본문에서 제품·장비·시술 언급
+### 3단계 — 채널별 정보 추출 (10~15턴, 병렬 활용)
+
+**병렬화 가능한 것은 한 턴에 묶어라:**
+- 홈페이지 WebFetch (메인 + 시술소개/의료진/이벤트 서브페이지) — 2~3회 WebFetch 병렬
+- SNS 4종 curl — 인스타·블로그RSS·카카오·유튜브 메타태그를 한 턴에 4개 병렬 Bash
+- 광고채널 4종 WebSearch — 강남언니·바비톡·여신티켓·성예사 검색을 한 턴에 4개 병렬
+
+**채널별 추출:**
+- 네이버 플레이스: 2단계에서 이미 추출 완료
+- 홈페이지: **시술소개(product) 페이지를 우선 크롤링** → 의사 상세·장비·제품·이벤트·가격표·언어 옵션·지점 정보
+- SNS 4종: 운영 여부 + 활성도(팔로워·포스트수·최근 게시일·구독자수)
 - 광고채널 4종: 등록 여부·평점·이벤트 카드·가격·시술명·후기 수
 
 ### 4단계 — products / equipment / treatments 추출
@@ -118,21 +133,18 @@ description: 한 미용·피부과 병원의 공식 정보를 웹에서 수집�
 - 같은 항목이 여러 채널에 나오면 `sources` 배열에 모두 기록.
 - 시술 가격은 `price.text` 원문 + `price.low/high` 정수 분리. "상담 후 결정" 같은 텍스트는 `low/high = null`.
 
-### 5단계 — 검증
-출력을 `scripts/validate_output.py` 로 검증:
-```bash
-python .claude/skills/hospital-crawler/scripts/validate_output.py <output.json>
-```
-실패 시 누락 필드 채우거나 타입 수정 후 재검증.
+### 5단계 — JSON 조립 + 검증 (2~3턴)
+- `assets/output_skeleton.json` 의 구조에 수집한 값을 채워 JSON 을 완성한다. **skeleton 의 키 이름을 그대로 사용** — 특히 `treatment_name` (❌ `name`).
+- `crawl_meta` 채우기:
+  - `status`: 전 채널 정상 = `"success"`, 일부 실패 = `"partial"`, 핵심 정보 없음 = `"failed"`
+  - `sources_used`: 실제로 열어본 URL 배열
+  - `crawl_date`: 오늘 날짜 ISO (YYYY-MM-DD)
+  - `notes`: 영업 인사이트 배열
+- `run_meta` 는 호출자(runner)가 SDK 응답에서 주입. 모르면 `null` 로.
+- 결과 JSON 을 **Write 도구로 파일에 저장**한다. 파일 경로는 `output/{slug}_{naver_place_id}.json`. Write 는 도구 입력으로 전달되므로 즉시 쓰기가 가능하다 (LLM 출력 토큰으로 스트리밍하지 않음).
+- `scripts/validate_output.py` 로 검증. 실패 시 수정 후 재검증.
 
-### 6단계 — 메타 채우기
-- `crawl_meta.status`: 전 채널 정상 = `"success"`, 일부 실패 = `"partial"`, 핵심 정보(이름/주소/식별자) 없음 = `"failed"`
-- `crawl_meta.sources_used`: 실제로 열어본 URL 들의 배열
-- `crawl_meta.crawl_date`: 오늘 날짜 ISO (YYYY-MM-DD)
-- `crawl_meta.notes`: 영업 인사이트 (예: "잠실점 강남언니 미등록, 형제 지점은 등록", "5개 언어 운영 — K-뷰티 인바운드 가치 높음")
-- `run_meta` 는 호출자(runner)가 SDK 응답에서 주입할 수 있도록 비워둬도 됨. 모르면 `null` 들로 채움.
-
-### 7단계 — 회고 로그 (retro)
+### 6단계 — 회고 로그 (retro)
 크롤링 중 겪은 문제·우회·누락을 `retro/issues.jsonl` 에 **append** 한다. 크롤링 결과(JSON)와 별개로, 스킬 자체를 개선하기 위한 기록이다.
 
 **비용은 거의 0** — JSON 저장 직후 짧은 JSONL 몇 줄 쓰는 것뿐. 크롤링 워크플로를 늘리지 않는다.
@@ -175,6 +187,10 @@ retro/issues.jsonl 을 읽고 hospital-crawler 스킬 파일들을 개선해줘
 **4. 영업 신호를 잘 살릴 것.** `mention_count`, `event_count`, `ad_active`, `follower_count`, `last_post_at` 같은 숫자·날짜는 영업팀이 가장 먼저 보는 신호다. 본문에서 확인 가능하면 반드시 채운다.
 
 **5. 검증된 출력만 반환.** 마지막에 반드시 `scripts/validate_output.py` 로 검증하고, 실패 시 호출자에게 어떤 필드가 문제인지 알린다.
+
+**6. JSON 은 Write 도구로 저장.** 결과 JSON 을 Write 도구로 `output/` 에 직접 저장한다. Write 의 content 는 도구 입력 파라미터로 전달되어 즉시 쓰기가 가능하다. 응답 본문에 JSON 전체를 포함하면 LLM 이 토큰 단위로 스트리밍하게 되어 5분+ 낭비.
+
+**7. 턴 효율.** 20~25턴 목표. 독립적인 도구 호출은 반드시 한 턴에 병렬로 묶는다. 중간 진행 보고 text 는 최소화.
 
 ## claude-agent-sdk 에서 사용할 때
 
